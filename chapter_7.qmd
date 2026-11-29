@@ -740,7 +740,7 @@ $(\text{א})\impliedby(\text{ג})+(\text{ב})$: לפי ההנחות מתקיים
 \end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2x+2y\\3x-3y\\3x+5y\end{pmatrix}$$
 :::
 ::: remark
-יש אנלוגיה בין הרכבה של העתקות לינאריות לבין כפל מטריצות. בפרט, אין חוק חילוף להרכבה גם אם לשתי ההרכבות יש אותו תחום וטווח. כלומר, עבור ה\"ל $S,T:V\to V$ לא בהכרח מתקיים $T\circ S=S\circ T$. בתור דוגמה נגדית ניקח $V=\mathbb{R}^2$ עם $$.T\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}y\\x\end{pmatrix},\quad S\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}x\\0\end{pmatrix}$$ שימו לב כי $T$ היא שיקוף ביחס לישר $y=x$, ואילו $S$ היא הטלה על ציר $x$. נחשב את ההרכבות ונקבל: $$\begin{aligned}
+יש אנלוגיה בין הרכבה של העתקות לינאריות לבין כפל מטריצות. בפרט, אין חוק חילוף להרכבה גם אם לשתי ההרכבות יש אותו תחום וטווח. כלומר, עבור העתקות לינאריות $S,T:V\to V$ לא בהכרח מתקיים $T\circ S=S\circ T$. בתור דוגמה נגדית ניקח $V=\mathbb{R}^2$ עם $$.T\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}y\\x\end{pmatrix},\quad S\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}x\\0\end{pmatrix}$$ שימו לב כי $T$ היא שיקוף ביחס לישר $y=x$, ואילו $S$ היא הטלה על ציר $x$. נחשב את ההרכבות ונקבל: $$\begin{aligned}
 (T\circ S)\begin{pmatrix}x\\y\end{pmatrix}&=T\begin{pmatrix}x\\0\end{pmatrix}=\begin{pmatrix}0\\x\end{pmatrix} \\
 (S\circ T)\begin{pmatrix}x\\y\end{pmatrix}&=S\begin{pmatrix}y\\x\end{pmatrix}=\begin{pmatrix}y\\0\end{pmatrix}
 \end{aligned}$$ אם כן, מתקיים $T\circ S\neq S\circ T$.
