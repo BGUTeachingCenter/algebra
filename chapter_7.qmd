@@ -827,7 +827,7 @@ $(\text{א})\impliedby(\text{ג})+(\text{ב})$: לפי ההנחות מתקיים
 
 ב.  הכללה של הסעיף הקודם: תהי $T_A:\mathbb{F}^n\to\mathbb{F}^m$ כאשר $A\in\mathbb{M}_{m\times n}(\mathbb{F})$. ניקח את הבסיסים הסטנדרטיים $E_n,E_m$ ל- $\mathbb{F}^n,\mathbb{F}^m$ בהתאמה, ונקבל:
 
-    $$\begin{aligned}
+$$\begin{aligned}
     [T_A]_{E_m}^{E_n}&=\begin{pmatrix}
     \begin{array}{c}
     |\\[-0.4ex]
@@ -870,9 +870,10 @@ $(\text{א})\impliedby(\text{ג})+(\text{ב})$: לפי ההנחות מתקיים
     |
     \end{array}
     \end{pmatrix}=A
-    \end{aligned}$$
+    \end{aligned}
+$$
 
-    אם כן, ההצגה הטבעית של $T_A$ היא לפי הבסיסים הסטנדרטיים. המטריצה המייצגת במקרה זה היא $A$ עצמה.
+ אם כן, ההצגה הטבעית של $T_A$ היא לפי הבסיסים הסטנדרטיים. המטריצה המייצגת במקרה זה היא $A$ עצמה.
 
 ג.  תהי $T:\mathbb{M}_{2\times 2}(\mathbb{F})\to\mathbb{M}_{2\times 2}(\mathbb{F})$ העתקת השחלוף המוגדרת ע\"י $$.T(A)=A^t$$ ניקח את הבסיס הסטנדרטי $$E=\Set{\begin{pmatrix}
     1 & 0 \\
