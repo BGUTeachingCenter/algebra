@@ -240,7 +240,7 @@ $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ נקראת לכסינה אם היא ד�
 1.  המטריצה $$A=\begin{pmatrix}
     1 & 0 \\
     1 & 2  
-    \end{pmatrix}$$ היא אלכסונית כי עבור המטריצות $$D=\begin{pmatrix}
+    \end{pmatrix}$$ היא לכסינה כי עבור המטריצות $$D=\begin{pmatrix}
     1 & 0 \\
     0 & 2  
     \end{pmatrix},\quad P=\begin{pmatrix}
@@ -379,7 +379,7 @@ v_1 & v_2 & \cdots & v_n \\
 &=PD
 \end{aligned}$$ נכפיל מימין ב- $P^{-1}$ ונקבל $A=PDP^{-1}$, שוב.
 
-בכיוון השני, נניח כי $A$ לכסינה ולכן קיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$ כך ש- $P$ הפיכה, $D$ אלכסונית ומתקיים $$.A=PDP^{-1}$$ נסמן ב- $v_1,...,v_n$ את עמודות $A$ (לפי הסדר) ונסתכל על הבסיס הסדור $B=\Set{v_1,...,v_n}$. זהו בסיס ל- $\mathbb{F}^n$ כי $P$ הפיכה. מתקיים $$.P=\left(
+בכיוון השני, נניח כי $A$ לכסינה ולכן קיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$ כך ש- $P$ הפיכה, $D$ אלכסונית ומתקיים $$.A=PDP^{-1}$$ נסמן ב- $v_1,...,v_n$ את עמודות $P$ (לפי הסדר) ונסתכל על הבסיס הסדור $B=\Set{v_1,...,v_n}$. זהו בסיס ל- $\mathbb{F}^n$ כי $P$ הפיכה. מתקיים $$.P=\left(
 \begin{array}{cccc}
 \big| & \big| &        & \big| \\
 v_1 & v_2 & \cdots & v_n \\
@@ -427,7 +427,7 @@ $$
 .\lambda_i v_i=\alpha_1 \lambda_i v_1+...+\alpha_{i-1}\lambda_i v_{i-1}
 $$ {#eq-eigenvalues-3}
 
-לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$.\underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $2\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם כן, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$ זו סתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל. ◻
+לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$.\underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $1\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם כן, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$ זו סתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל. ◻
 :::
 ::: definition
 לכל ע\"ע $\lambda_i\in\mathbb{F}$ של $A$, נסמן $g_i=\dim(V_{\lambda_i})$ ונקרא לו הריבוי הגיאומטרי של הע\"ע $\lambda_i$.
@@ -447,10 +447,10 @@ $$ {#eq-eigenvalues-3}
 לפני שנתאר את האלגוריתם, יש צורך בהגדרת מספר נוסף הקשור לע\"ע (בדומה לריבוי הגיאומטרי). כאן יש קשר לפירוק לגורמים של הפולינום האופייני:
 
 ::: definition
-המעריך $a_i$ של $x-\lambda_i$ בפיצול $$p_A(x)=(x-\lambda_1)^{a_1}\cdots(x-\lambda_i)^{a_i}\dots(x-\lambda_k)^{a_k}$$ נקרא הריבוי האלגברי של הע\"ע $\lambda_i$.
+המעריך $a_i$ של הגורם $x-\lambda_i$ בפולינום האופייני $p_A(x)$ נקרא הריבוי האלגברי של הע\"ע $\lambda_i$.
 :::
 ::: remark
-$p_A(x)$ הוא פולינום ממעלה $n$, כי בפיתוח של $\det(xI_n-A)$ מופיע $x^n$ ולכל שאר האיברים יש מעריכים קטנים יותר כחזקות של $x$. מצד שני, ניתן לחשב את המעלה לפי הפיצול לגורמים לינאריים. כך נקבל $$.\sum_{i=1}^k a_i=n$$
+$p_A(x)$ הוא פולינום ממעלה $n$, כי בפיתוח של $\det(xI_n-A)$ מופיע $x^n$ ולכל שאר האיברים יש מעריכים קטנים יותר כחזקות של $x$. אם $p_A(x)$ מתפצל כולו לגורמים לינאריים מעל $\mathbb{F}$, ניתן לחשב את המעלה לפי הפיצול לגורמים לינאריים. כך נקבל $$.\\sum_{i=1}^k a_i=n$$
 :::
 ::: example
 עבור $$A=\begin{pmatrix}
@@ -540,7 +540,7 @@ D&=\begin{pmatrix}
     \end{pmatrix}\\
     &=\mathop{\mathrm{Span}}\left(\begin{pmatrix}-1\\1\\0\end{pmatrix},\begin{pmatrix}-1\\0\\1\end{pmatrix}\right)
     \end{aligned}$$ מכאן $g_1=a_1=2$. נעבור למרחב העצמי הבא ונבצע דירוג קנוני כדי למצוא בסיס: $$\begin{aligned}
-    V_1&=\mathop{\mathrm{N}}(3I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
+    V_3&=\mathop{\mathrm{N}}(3I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
     2 & -1 & -1\\
     -1 & 2 & -1\\
     -1 & -1 & 2
@@ -656,13 +656,13 @@ x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
 2.  *לכל $1\leq i\leq k$ מתקיים $$.g_i=a_i$$*
 :::
 ::: proof
-כפי שכבר תיארנו בשלב 2 של אלגוריתם הלכסון, שילוב שני התנאים מספיק ללכסינות $A$. נדגיש שוב: איחוד הבסיסים של המרחבים העצמיים הוא קבוצה בת\"ל (לפי מסקנה -@cor-eigenspace-union) המורכבת מ- $$\sum_{i=1}^ng_i=\sum_{i=1}^na_i=n$$ וקטורים עצמיים. לכן, זהו בסיס ל- $\mathbb{F}^n$ לפי משפט \"שלישי חינם\", ומכאן נובע כי $A$ לכסינה לפי משפט הלכסון.
+כפי שכבר תיארנו בשלב 2 של אלגוריתם הלכסון, שילוב שני התנאים מספיק ללכסינות $A$. נדגיש שוב: איחוד הבסיסים של המרחבים העצמיים הוא קבוצה בת\"ל (לפי מסקנה -@cor-eigenspace-union) המורכבת מ- $$\sum_{i=1}^k g_i=\sum_{i=1}^k a_i=n$$ וקטורים עצמיים. לכן, זהו בסיס ל- $\mathbb{F}^n$ לפי משפט \"שלישי חינם\", ומכאן נובע כי $A$ לכסינה לפי משפט הלכסון.
 
 כדי להראות ששני התנאים הכרחיים, נניח כי $A$ לכסינה. כלומר קיימות $P\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה ו- $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ אלכסונית כך ש- $$.A=PDP^{-1}$$ לפי טענה -@prp-char-poly מתקיים $$,p_A(x)=p_D(x)=\det\begin{pmatrix}
 x-\lambda_1 & \cdots & 0 \\
 \vdots & \ddots & 0 \\
 0 & \cdots & x-\lambda_k
-\end{pmatrix}=(x-\lambda_1)^{a_1}\cdots(x-\lambda_k)^{a_k}$$ כאשר לכל $1\leq i\leq k$ הריבוי האלגברי $a_i$ הוא מספר ההופעות של $\lambda_i$ על האלכסון הראשי של $D$. אבל זה גם בדיוק הריבוי הגיאומטרי $g_i$, כי מדובר במספר הו\"ע (עמודות $P$) שמתאימים ל- $\lambda_i$. ◻
+\end{pmatrix}=(x-\lambda_1)^{a_1}\cdots(x-\lambda_k)^{a_k}$$ כאשר לכל $1\leq i\leq k$ הריבוי האלגברי $a_i$ הוא מספר ההופעות של $\lambda_i$ על האלכסון הראשי של $D$. עמודות $P$ המתאימות להופעות של $\lambda_i$ על האלכסון של $D$ נותנות $a_i$ וקטורים עצמיים בת\"ל ב- $V_{\lambda_i}$, ולכן $g_i\geq a_i$. יחד עם הטענה הקודמת $g_i\leq a_i$ מתקבל $g_i=a_i$. ◻
 :::
 ::: exercise
 לאילו $a,b\in\mathbb{R}$ המטריצה $$A=\begin{pmatrix}
@@ -718,7 +718,7 @@ x-a & b \\
     0 & \cdots & \lambda_n^k
     \end{pmatrix}$$*
 
-2.  *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ מטריצה לכסינה כך שקיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$ אלכסונית והפיכה עבורן $$.A=PDP^{-1}$$ אז לכל $k\in\mathbb{N}$ מתקיים $$.A^k=PD^kP^{-1}$$*
+2.  *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ מטריצה לכסינה כך שקיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$, כאשר $P$ הפיכה ו- $D$ אלכסונית, כך ש- $$.A=PDP^{-1}$$ אז לכל $k\in\mathbb{N}$ מתקיים $$.A^k=PD^kP^{-1}$$*
 :::
 ::: proof
 ההוכחה הפורמלית היא באינדוקציה, אבל נסתפק בתיאור החישוב בכל סעיף. יהי $k\in\mathbb{N}$.
@@ -908,7 +908,7 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
     (-1)^k & 0 & 0 \\
     0 & 0 & 0 \\
     0 & 0 & 1
-    \end{pmatrix}=D$$ לכל $k\in\mathbb{N}$. לכן, לכל $k=2m-1$ אי-זוגי נקבל $$.A^{2m-1}=PD^{2m-1}P^{-1}=PDP^{-1}=A$$ לעומת זאת, לכל $k=2m$ זוגי נקבל $$.A^{2m}=PD^{2m}P^{-1}=PD^2P^{-1}=A^2$$
+    \end{pmatrix}$$ אם $k$ אי-זוגי אז $D^k=D$, ואם $k$ זוגי אז $D^k=D^2$. לכן, לכל $k=2m-1$ אי-זוגי נקבל $$.A^{2m-1}=PD^{2m-1}P^{-1}=PDP^{-1}=A$$ לעומת זאת, לכל $k=2m$ זוגי נקבל $$.A^{2m}=PD^{2m}P^{-1}=PD^2P^{-1}=A^2$$
 :::
 ניזכר בהגדרה לפולינום של מטריצה $A\in\mathbb{M}_{n\times n}(\mathbb{F})$. למעשה, מדובר בצירוף לינארי של חזקות המטריצה, כאשר $A^0=I_n$.
 
@@ -952,7 +952,7 @@ p(A)&=A^2+3A+2I_2=\begin{pmatrix}
 
 1.  *אם $v\in\mathbb{F}^n$ הוא ו\"ע של $A$ המתאים לע\"ע $\lambda\in\mathbb{F}$, אז הוא גם ו\"ע של $p(A)$ המתאים לע\"ע $p(\lambda)$.*
 
-2.  *אם $A$ לכסינה כך שקיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$ אלכסונית והפיכה עבורן $A=PDP^{-1}$, אז גם $p(A)$ לכסינה ומתקיים $$.p(A)=P\cdot p(D)\cdot P^{-1}$$*
+2.  *אם $A$ לכסינה כך שקיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$, כאשר $P$ הפיכה ו- $D$ אלכסונית, כך ש- $A=PDP^{-1}$, אז גם $p(A)$ לכסינה ומתקיים $$.p(A)=P\cdot p(D)\cdot P^{-1}$$*
 :::
 ::: proof
 נכתוב $$p(x)=a_mx^m+....+a_1x+a_0$$ כאשר $a_0,a_1,...,a_m\in\mathbb{F}$.
@@ -1001,7 +1001,7 @@ p(A)&=A^2+3A+2I_2=\begin{pmatrix}
 -1 & 1 & 1\\
 1 & 0 & -1\\
 1 & -1 & 0
-\end{pmatrix}$$ לכן, לפי טענה -@prp-matrix-poly נובע כי לכל פולינום $p(x)$ מתקיים $$.p(A)=PDP^{-1}=\begin{pmatrix}
+\end{pmatrix}$$ לכן, לפי טענה -@prp-matrix-poly נובע כי לכל פולינום $p(x)$ מתקיים $$.p(A)=Pp(D)P^{-1}=\begin{pmatrix}
 1 & 1 & 1 \\ 
 1 & 1 & 0 \\
 1 & 0 & 1
@@ -1014,7 +1014,7 @@ p(1) & 0 & 0\\
 1 & 0 & -1\\
 1 & -1 & 0
 \end{pmatrix}$$ למשל, עבור $p(x)=x^5+2x^3+5$ נקבל: $$\begin{aligned}
-p(A)&=PDP^{-1}=\begin{pmatrix}
+p(A)&=Pp(D)P^{-1}=\begin{pmatrix}
 1 & 1 & 1 \\ 
 1 & 1 & 0 \\
 1 & 0 & 1
