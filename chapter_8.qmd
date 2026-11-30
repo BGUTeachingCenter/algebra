@@ -23,9 +23,9 @@ a_1^k & 0 & \cdots & 0 \\
 ::: definition
 תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$.
 
-1.  $\lambda\in\mathbb{F}$ נקרא ערך עצמי (ע\"ע) של $A$ אם קיים $\underline{0}\neq v\in\mathbb{F}^n$ כך ש- $$.Av=\lambda v$$ $v$ כנ\"ל נקרא וקטור עצמי (ו\"ע) של $A$ המתאים ל- $\lambda$.
+א.  $\lambda\in\mathbb{F}$ נקרא ערך עצמי (ע\"ע) של $A$ אם קיים $\underline{0}\neq v\in\mathbb{F}^n$ כך ש- $$.Av=\lambda v$$ $v$ כנ\"ל נקרא וקטור עצמי (ו\"ע) של $A$ המתאים ל- $\lambda$.
 
-2.  עבור ע\"ע $\lambda\in\mathbb{F}$ המרחב העצמי שלו הוא $$.V_{\lambda}=\Set{v\in\mathbb{F}^n|Av=\lambda v}$$ המרחב העצמי מורכב מכל הו\"ע המתאימים ל- $\lambda$, יחד עם וקטור האפס.
+ב.  עבור ע\"ע $\lambda\in\mathbb{F}$ המרחב העצמי שלו הוא $$.V_{\lambda}=\Set{v\in\mathbb{F}^n|Av=\lambda v}$$ המרחב העצמי מורכב מכל הו\"ע המתאימים ל- $\lambda$, יחד עם וקטור האפס.
 :::
 ![כאן $v=\begin{pmatrix}1 \\ 1\end{pmatrix}$ הוא ו\"ע המתאים לע\"ע $\lambda=3$](images/Eigenvector.png){#fig-Eigenvector width="60%" fig-align="center"}
 
@@ -58,19 +58,19 @@ a_1^k & 0 & \cdots & 0 \\
 ::: {.proposition #prp-eigen-det}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ ויהי $\lambda\in\mathbb{F}$ (לא בהכרח ע\"ע). אז מתקיים:*
 
-1.  *$$V_{\lambda}=\mathop{\mathrm{N}}(\lambda I_n-A)$$ בפרט, $V_{\lambda}$ הוא תת-מרחב של $\mathbb{F}^n$.*
+א.  *$$V_{\lambda}=\mathop{\mathrm{N}}(\lambda I_n-A)$$ בפרט, $V_{\lambda}$ הוא תת-מרחב של $\mathbb{F}^n$.*
 
-2.  *$$\det(\lambda I_n-A)=0 \iff V_{\lambda}\neq\Set{\underline{0}} \iff \text{$\lambda$ הוא ע"ע של $A$}$$*
+ב.  *$$\det(\lambda I_n-A)=0 \iff V_{\lambda}\neq\Set{\underline{0}} \iff \text{$\lambda$ הוא ע"ע של $A$}$$*
 :::
 ::: proof
 
 
-1.  לכל $v\in\mathbb{F}^n$ מתקיים: $$\begin{aligned}
+א.  לכל $v\in\mathbb{F}^n$ מתקיים: $$\begin{aligned}
     v\in V_{\lambda} &\iff Av=\lambda v \iff \lambda v-Av=\underline{0} \\
     &\iff (\lambda I_n-A)v=\underline{0} \iff v\in\mathop{\mathrm{N}}(\lambda I_n-A)
     \end{aligned}$$ קיבלנו כי $V_{\lambda}=\mathop{\mathrm{N}}(\lambda I_n-A)$. בפרט, זהו תת-מרחב של $\mathbb{F}^n$.
 
-2.  לפי ההגדרה, $\lambda$ הוא ע\"ע של $A$ אם ורק אם קיים $v\neq\underline{0}$ כך ש- $Av=\lambda v$. התנאי האחרון בדיוק שקול לתנאי $V_{\lambda}\neq\Set{\underline{0}}$. לפי הסעיף הקודם ומשפט -@thm-invertible עבור המטריצה $\lambda I_n-A$, מתקיים: $$\begin{aligned}
+ב.  לפי ההגדרה, $\lambda$ הוא ע\"ע של $A$ אם ורק אם קיים $v\neq\underline{0}$ כך ש- $Av=\lambda v$. התנאי האחרון בדיוק שקול לתנאי $V_{\lambda}\neq\Set{\underline{0}}$. לפי הסעיף הקודם ומשפט -@thm-invertible עבור המטריצה $\lambda I_n-A$, מתקיים: $$\begin{aligned}
     V_{\lambda}\neq\Set{\underline{0}} &\iff \mathop{\mathrm{N}}(\lambda I_n-A)\neq {\underline{0}} \iff \text{$\lambda I_n-A$ אינה הפיכה} \\
     &\iff \det(\lambda I_n-A)=0
     \end{aligned}$$
@@ -233,7 +233,7 @@ $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ נקראת לכסינה אם היא ד�
 ::: example
 
 
-1.  המטריצה $$A=\begin{pmatrix}
+א.  המטריצה $$A=\begin{pmatrix}
     1 & 0 \\
     1 & 2  
     \end{pmatrix}$$ היא לכסינה כי עבור המטריצות $$D=\begin{pmatrix}
@@ -253,7 +253,7 @@ $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ נקראת לכסינה אם היא ד�
     1 & 1  
     \end{pmatrix}=A$$
 
-2.  בדוגמה -@exm-similar ראינו כי $$A=\begin{pmatrix}
+ב.  בדוגמה -@exm-similar ראינו כי $$A=\begin{pmatrix}
     2 & -1 \\
     -1 & 2
     \end{pmatrix},\quad B=\begin{pmatrix}
@@ -295,20 +295,20 @@ $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ נקראת לכסינה אם היא ד�
 ::: {.proposition #prp-char-poly}
 *יהיו $A,B\in\mathbb{M}_{n\times n}(\mathbb{F})$ דומות. אז מתקיים:*
 
-1.  *לכל $\lambda\in\mathbb{F}$ המטריצות $$\lambda I_n-A,\,\lambda I_n-B$$ דומות.*
+א.  *לכל $\lambda\in\mathbb{F}$ המטריצות $$\lambda I_n-A,\,\lambda I_n-B$$ דומות.*
 
-2.  *מתקיים $$.p_A(x)=p_B(x)$$*
+ב.  *מתקיים $$.p_A(x)=p_B(x)$$*
 
-3.  *ל- $A,B$ יש אותם ע\"ע.*
+ג.  *ל- $A,B$ יש אותם ע\"ע.*
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
 לפי הנתון, קיימת $P\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה כך ש- $$.A=PBP^{-1}$$
 
-1.  יהי $\lambda\in\mathbb{F}$. מתקיים $$.P(\lambda I_n-B)P^{-1}=\lambda PP^{-1}-PBP^{-1}=\lambda I_n-A$$ לכן, שתי המטריצות דומות.
+א.  יהי $\lambda\in\mathbb{F}$. מתקיים $$.P(\lambda I_n-B)P^{-1}=\lambda PP^{-1}-PBP^{-1}=\lambda I_n-A$$ לכן, שתי המטריצות דומות.
 
-2.  זו מסקנה מהסעיף הקודם ותרגיל -@exr-similar-det. דטרמיננטות של מטריצות דומות הן שוות, ולכן $$.p_A(x)=\det(xI_n-A)=\det(xI_n-B)=p_B(x)$$
+ב.  זו מסקנה מהסעיף הקודם ותרגיל -@exr-similar-det. דטרמיננטות של מטריצות דומות הן שוות, ולכן $$.p_A(x)=\det(xI_n-A)=\det(xI_n-B)=p_B(x)$$
 
-3.  לפי הסעיף הקודם וטענה -@prp-eigen-det, נובע כי $$.\text{$\lambda$ הוא ע"ע של $A$} \iff p_A(\lambda)=0 \iff p_B(\lambda)=0 \iff \text{$\lambda$ הוא ע"ע של $B$}$$ כלומר: ל- $A,B$ יש אותם ע\"ע.
+ג.  לפי הסעיף הקודם וטענה -@prp-eigen-det, נובע כי $$.\text{$\lambda$ הוא ע"ע של $A$} \iff p_A(\lambda)=0 \iff p_B(\lambda)=0 \iff \text{$\lambda$ הוא ע"ע של $B$}$$ כלומר: ל- $A,B$ יש אותם ע\"ע.
 :::
 ## משפט הלכסון ויישומו
 
@@ -486,7 +486,7 @@ D&=\begin{pmatrix}
 ::: example
 
 
-1.  נחזור לדוגמה -@exm-no-split: $$A=\begin{pmatrix}
+א.  נחזור לדוגמה -@exm-no-split: $$A=\begin{pmatrix}
     0 & -1 \\
     1 & 0
     \end{pmatrix}$$ הע\"ע הם $\lambda_{1,2}=\pm i$, ולכן ניתן ללכסן את $A$ רק מעל $\mathbb{C}$. כבר מצאנו בסיס לכל מרחב עצמי, ולכן נבחר את הו\"ע הבאים: $$v_1=\begin{pmatrix}1\\-i\end{pmatrix},\quad v_2=\begin{pmatrix}1\\i\end{pmatrix}$$ הריבוי הגיאומטרי של כל ע\"ע הוא $1$, וזה גם הריבוי האלגברי כי מתקיים $$.p_A(x)=x^2+1=(x-i)(x+i)$$ קיבלנו כי $A$ לכסינה. יש בסיס $B=\Set{v_1,v_2}$ של ו\"ע, ובהתאם אליו נקבל $$.P=\begin{pmatrix}
@@ -497,7 +497,7 @@ D&=\begin{pmatrix}
     0 & -i
     \end{pmatrix}$$ ניתן לבדוק ישירות כי $A=PDP^{-1}$.
 
-2.  נסתכל על $$.A=\begin{pmatrix}
+ב.  נסתכל על $$.A=\begin{pmatrix}
     1 & 1 & 1\\
     1 & 1 & 1\\
     1 & 1 & 1
@@ -566,7 +566,7 @@ D&=\begin{pmatrix}
 
     מקובל לכתוב בסמיכות ו\"ע המתאימים לאותו ע\"ע.
 
-3.  נראה שהמטריצה הבאה אינה לכסינה (לא מעל $\mathbb{R}$ ולא מעל $\mathbb{C}$): $$A=\begin{pmatrix}
+ג.  נראה שהמטריצה הבאה אינה לכסינה (לא מעל $\mathbb{R}$ ולא מעל $\mathbb{C}$): $$A=\begin{pmatrix}
     2 & 1 & 0 \\
     0 & 2 & 1 \\
     0 & 0 & 3
@@ -648,9 +648,9 @@ x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
 ::: {.theorem #thm-diag2}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$. אז $A$ לכסינה מעל $\mathbb{F}$ אם ורק אם מתקיימים התנאים הבאים:*
 
-1.  *$p_A(x)$ מתפצל לגורמים לינאריים מעל $\mathbb{F}$, כלומר קיים פיצול מהצורה $$.p_A(x)=(x-\lambda_1)^{a_1}\cdots(x-\lambda_k)^{a_k}$$*
+א.  *$p_A(x)$ מתפצל לגורמים לינאריים מעל $\mathbb{F}$, כלומר קיים פיצול מהצורה $$.p_A(x)=(x-\lambda_1)^{a_1}\cdots(x-\lambda_k)^{a_k}$$*
 
-2.  *לכל $1\leq i\leq k$ מתקיים $$.g_i=a_i$$*
+ב.  *לכל $1\leq i\leq k$ מתקיים $$.g_i=a_i$$*
 :::
 ::: proof
 כפי שכבר תיארנו בשלב 2 של אלגוריתם הלכסון, שילוב שני התנאים מספיק כדי להבטיח ש- $A$ לכסינה. נדגיש שוב: איחוד הבסיסים של המרחבים העצמיים הוא קבוצה בת\"ל (לפי מסקנה -@cor-eigenspace-union) המורכבת מ- $$\sum_{i=1}^k g_i=\sum_{i=1}^k a_i=n$$ וקטורים עצמיים. לכן, זהו בסיס ל- $\mathbb{F}^n$ לפי משפט \"שלישי חינם\", ומכאן נובע כי $A$ לכסינה לפי משפט הלכסון.
@@ -674,18 +674,18 @@ x-a & b \\
 ::: {.exercise #exr-not-similar}
 יהיו $A,B\in\mathbb{M}_{n\times n}(\mathbb{C})$ כך שמתקיים $p_A(x)=p_B(x)$.
 
-1.  הוכיחו כי אם $A,B$ לכסינות, אז הן דומות.
+א.  הוכיחו כי אם $A,B$ לכסינות, אז הן דומות.
 
-2.  אם לא נתון כי $A,B$ לכסינות, האם הן בהכרח דומות?
+ב.  אם לא נתון כי $A,B$ לכסינות, האם הן בהכרח דומות?
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
-1.  נניח כי $$,p_A(x)=p_B(x)=(x-\lambda_1)\cdots(x-\lambda_n)$$ כאשר $\lambda_1,...,\lambda_n\in\mathbb{F}$ לא בהכרח שונים. מכיוון ש- $A$ ו- $B$ לכסינות, שתיהן דומות למטריצה $$.D=\begin{pmatrix}
+א.  נניח כי $$,p_A(x)=p_B(x)=(x-\lambda_1)\cdots(x-\lambda_n)$$ כאשר $\lambda_1,...,\lambda_n\in\mathbb{F}$ לא בהכרח שונים. מכיוון ש- $A$ ו- $B$ לכסינות, שתיהן דומות למטריצה $$.D=\begin{pmatrix}
     \lambda_1 & \cdots & 0 \\
     \vdots & \ddots & \vdots \\
     0 & \cdots & \lambda_n
     \end{pmatrix}$$ פירוש הדבר שקיימות $P,Q\in\mathbb{M}_{n\times n}(\mathbb{C})$ הפיכות כך ש- $$.A=PDP^{-1},\quad B=QDQ^{-1}$$ מכאן נובע כי $D=Q^{-1}BQ$ וע\"י הצבה במשוואה השנייה נקבל $$.A=P(Q^{-1}BQ)P^{-1}=(PQ^{-1})B(PQ^{-1})^{-1}$$ נסמן $R=PQ^{-1}$. $R$ הפיכה, והראינו כי $A=RBR^{-1}$, כלומר $A,B$ דומות.
 
-2.  לא. לצורך דוגמה נגדית נבחר $n=2$ ושתי מטריצות עם ע\"ע יחיד בעל ריבוי אלגברי $2$, כי אחרת שתיהן יהיו לכסינות (ודומות לפי הסעיף הקודם). למשל:
+ב.  לא. לצורך דוגמה נגדית נבחר $n=2$ ושתי מטריצות עם ע\"ע יחיד בעל ריבוי אלגברי $2$, כי אחרת שתיהן יהיו לכסינות (ודומות לפי הסעיף הקודם). למשל:
 
     $$A=\begin{pmatrix}
     0 & 1 \\
@@ -701,7 +701,7 @@ x-a & b \\
 ::: {.proposition #prp-matrix-power}
 **
 
-1.  *תהי $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ מטריצה אלכסונית מהצורה $$,D=\begin{pmatrix}
+א.  *תהי $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ מטריצה אלכסונית מהצורה $$,D=\begin{pmatrix}
     \lambda_1 & \cdots & 0 \\
     \vdots & \ddots & \vdots \\
     0 & \cdots & \lambda_n
@@ -711,12 +711,12 @@ x-a & b \\
     0 & \cdots & \lambda_n^k
     \end{pmatrix}$$*
 
-2.  *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ מטריצה לכסינה כך שקיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$, כאשר $P$ הפיכה ו- $D$ אלכסונית, כך ש- $$.A=PDP^{-1}$$ אז לכל $k\in\mathbb{N}$ מתקיים $$.A^k=PD^kP^{-1}$$*
+ב.  *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ מטריצה לכסינה כך שקיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$, כאשר $P$ הפיכה ו- $D$ אלכסונית, כך ש- $$.A=PDP^{-1}$$ אז לכל $k\in\mathbb{N}$ מתקיים $$.A^k=PD^kP^{-1}$$*
 :::
 ::: proof
 ההוכחה הפורמלית היא באינדוקציה, אבל נסתפק בתיאור החישוב בכל סעיף. יהי $k\in\mathbb{N}$.
 
-1.  המשמעות של חזקה עם מעריך $k$ היא שמכפילים את המטריצה בעצמה $k-1$ פעמים (ובסך הכל היא מופיעה $k$ פעמים). בכל שלב מכפילים שתי מטריצות אלכסוניות ומקבלים מטריצה אלכסונית שאיבריה על האלכסון הראשי הם המכפלות המתאימות, כלומר חזקות של הע\"ע של $D$.
+א.  המשמעות של חזקה עם מעריך $k$ היא שמכפילים את המטריצה בעצמה $k-1$ פעמים (ובסך הכל היא מופיעה $k$ פעמים). בכל שלב מכפילים שתי מטריצות אלכסוניות ומקבלים מטריצה אלכסונית שאיבריה על האלכסון הראשי הם המכפלות המתאימות, כלומר חזקות של הע\"ע של $D$.
 
     $$\begin{aligned}
     D^1&=D=\begin{pmatrix}
@@ -753,7 +753,7 @@ x-a & b \\
     \end{pmatrix}
     \end{aligned}$$
 
-2.  הפעם נקבל: $$\begin{aligned}
+ב.  הפעם נקבל: $$\begin{aligned}
     A^1&=A=PDP^{-1}=PD^1P^{-1} \\
     A^2&=A\cdot A=(PDP^{-1})(PDP^{-1})=P(D\cdot D)P^{-1}=PD^2P^{-1} \\
     &\;\vdots \\
@@ -802,12 +802,12 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
 2 & -2 & 1
 \end{pmatrix}$$
 
-1.  הראו כי $A$ לכסינה.
+א.  הראו כי $A$ לכסינה.
 
-2.  לכל $k\in\mathbb{N}$ חשבו את $A^k$.
+ב.  לכל $k\in\mathbb{N}$ חשבו את $A^k$.
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
-1.  נחשב פולינום אופייני בפיתוח לפי שורה $2$: $$\begin{aligned}
+א.  נחשב פולינום אופייני בפיתוח לפי שורה $2$: $$\begin{aligned}
     p_A(x)&=\det(xI_3-A)=\det\begin{pmatrix}
     x-5 & 2 & 2\\
     -2 & x-1 & 2\\
@@ -847,7 +847,7 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
     &=\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\1\\0\end{pmatrix},\begin{pmatrix}1\\0\\1\end{pmatrix}\right)
     \end{aligned}$$ לכן, הריבויים הגיאומטריים של $\lambda_1=1,\,\lambda_2=3$ הם $$g_1=a_1=1,\,g_2=a_2=2$$ ותנאי משפט הלכסון (גרסה -@thm-diag2) מתקיימים. כלומר $A$ לכסינה (ליתר דיוק, מעל $\mathbb{R}$).
 
-2.  מצאנו בסיס של ו\"ע. נבחר סדר ונסתכל על המטריצה שאלו עמודותיה: $$P=\begin{pmatrix}
+ב.  מצאנו בסיס של ו\"ע. נבחר סדר ונסתכל על המטריצה שאלו עמודותיה: $$P=\begin{pmatrix}
     1 & 1 & 1 \\ 
     1 & 1 & 0 \\
     1 & 0 & 1
@@ -882,7 +882,7 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
 ::: example
 יש מקרים פשוטים יותר בהם אין צורך למצוא את $P^{-1}$. אלה המקרים שבהם כל הע\"ע של המטריצה הלכסינה $A$ שייכים ל- $\Set{-1,0,1}$. נסתכל על שני מקרים כאלה:
 
-1.  אם המטריצה האלכסונית המתאימה היא $$,D=\begin{pmatrix}
+א.  אם המטריצה האלכסונית המתאימה היא $$,D=\begin{pmatrix}
     0 & 0 & 0 \\
     0 & 1 & 0 \\
     0 & 0 & 1
@@ -892,7 +892,7 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
     0 & 0 & 1^k
     \end{pmatrix}=D$$ לכל $k\in\mathbb{N}$. מכאן נובע כי $$,A^k=PD^kP^{-1}=PDP^{-1}=A$$ ואין צורך למצוא את $P^{-1}$. עדיין צריך לוודא ש- $A$ לכסינה כהצדקה לחישוב.
 
-2.  אם המטריצה האלכסונית המתאימה היא $$,D=\begin{pmatrix}
+ב.  אם המטריצה האלכסונית המתאימה היא $$,D=\begin{pmatrix}
     -1 & 0 & 0 \\
     0 & 0 & 0 \\
     0 & 0 & 1
@@ -942,14 +942,14 @@ p(A)&=A^2+3A+2I_2=\begin{pmatrix}
 ::: {.proposition #prp-matrix-poly}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ ויהי $p(x)$ פולינום.*
 
-1.  *אם $v\in\mathbb{F}^n$ הוא ו\"ע של $A$ המתאים לע\"ע $\lambda\in\mathbb{F}$, אז הוא גם ו\"ע של $p(A)$ המתאים לע\"ע $p(\lambda)$.*
+א.  *אם $v\in\mathbb{F}^n$ הוא ו\"ע של $A$ המתאים לע\"ע $\lambda\in\mathbb{F}$, אז הוא גם ו\"ע של $p(A)$ המתאים לע\"ע $p(\lambda)$.*
 
-2.  *אם $A$ לכסינה כך שקיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$, כאשר $P$ הפיכה ו- $D$ אלכסונית, כך ש- $A=PDP^{-1}$, אז גם $p(A)$ לכסינה ומתקיים $$.p(A)=P\cdot p(D)\cdot P^{-1}$$*
+ב.  *אם $A$ לכסינה כך שקיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$, כאשר $P$ הפיכה ו- $D$ אלכסונית, כך ש- $A=PDP^{-1}$, אז גם $p(A)$ לכסינה ומתקיים $$.p(A)=P\cdot p(D)\cdot P^{-1}$$*
 :::
 ::: proof
 נכתוב $$p(x)=a_mx^m+....+a_1x+a_0$$ כאשר $a_0,a_1,...,a_m\in\mathbb{F}$.
 
-1.  לכל $k\in\mathbb{N}$ מתקיים: $$\begin{aligned}
+א.  לכל $k\in\mathbb{N}$ מתקיים: $$\begin{aligned}
     Av&=\lambda v \\
     A^2v&=A(\lambda v)=\lambda^2 v \\
     &\thinspace\vdots \\
@@ -959,7 +959,7 @@ p(A)&=A^2+3A+2I_2=\begin{pmatrix}
     &=(a_m\lambda^m+...+a_1\lambda+a_0)v=p(\lambda)v
     \end{aligned}$$ קיבלנו כי $v$ הוא ו\"ע של $p(A)$ המתאים לע\"ע $p(\lambda)$.
 
-2.  לפי טענה -@prp-matrix-power מתקיים $$A^k=PD^kP^{-1}$$ לכל $k\in\mathbb{N}$. נציב זאת בנוסחה של $p(A)$ ונקבל: $$\begin{aligned}
+ב.  לפי טענה -@prp-matrix-power מתקיים $$A^k=PD^kP^{-1}$$ לכל $k\in\mathbb{N}$. נציב זאת בנוסחה של $p(A)$ ונקבל: $$\begin{aligned}
     p(A)&=a_mA^m+...+a_1A+a_0I_n=a_mPD^mP^{-1}+...+a_1PDP^{-1}+a_0I \\
     &=P(a_mD^m+...+a_1D+a_0I_n)P^{-1}=P\cdot p(D)\cdot P^{-1}
     \end{aligned}$$ זה מראה כי $p(A)$ לכסינה כי מתקיים $$p(D)=\begin{pmatrix}
@@ -1029,18 +1029,18 @@ p(A)&=Pp(D)P^{-1}=\begin{pmatrix}
 ::: exercise
 יהיו $A\in\mathbb{M}_{n\times n}(\mathbb{C})$ ו- $k\in\mathbb{N}$. נניח כי $A^k=\mathbf{0}_{n\times n}$.
 
-1.  הראו כי $0$ הוא הע\"ע היחיד של $A$. מהו הריבוי האלגברי שלו?
+א.  הראו כי $0$ הוא הע\"ע היחיד של $A$. מהו הריבוי האלגברי שלו?
 
-2.  האם $A$ בהכרח לכסינה?
+ב.  האם $A$ בהכרח לכסינה?
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
-1.  יהי $\lambda\in\mathbb{C}$ ע\"ע של $A$ (תמיד יש לפחות ע\"ע מרוכב אחד) המתאים לו\"ע $v\in\mathbb{C}^n$. מצד אחד: $$A^kv=\lambda^kv$$
+א.  יהי $\lambda\in\mathbb{C}$ ע\"ע של $A$ (תמיד יש לפחות ע\"ע מרוכב אחד) המתאים לו\"ע $v\in\mathbb{C}^n$. מצד אחד: $$A^kv=\lambda^kv$$
 
     מצד שני: $$A^kv=\mathbf{0}_{n\times n}v=\underline{0}$$
 
     מכאן נובע כי $$,\lambda^k v=\underline{0}$$ וזה גורר $$\lambda^k=0$$ כי אחרת כפל ב- $\frac{1}{\lambda^k}$ ייתן $v=\underline{0}$ וזו סתירה להגדרת ו\"ע. לכן, בהכרח $\lambda=0$ כנדרש. הריבוי האלגברי שלו הוא $n$, כי אין עוד ע\"ע וסכום הריבויים האלגבריים של מטריצה מסדר $n\times n$ הוא תמיד $n$.
 
-2.  התשובה היא לא. ראשית נשים לב שאם $A$ לכסינה, אז היא דומה למטריצה האלכסונית $\mathbf{0}_{n\times n}$ ולכן קיימת $P\in\mathbb{M}_{n\times n}(\mathbb{C})$ כך ש- $$.A=P\cdot\mathbf{0}_{n\times n}\cdot P^{-1}=\mathbf{0}_{n\times n}$$ אם כן, כדוגמה נגדית נמצא פתרון לא טריוויאלי למשוואה $A^k=\mathbf{0}_{n\times n}$ עבור $n,k\in\mathbb{N}$ מסוימים. נבחר $n=k=2$ ומטריצה $$.A=\begin{pmatrix}
+ב.  התשובה היא לא. ראשית נשים לב שאם $A$ לכסינה, אז היא דומה למטריצה האלכסונית $\mathbf{0}_{n\times n}$ ולכן קיימת $P\in\mathbb{M}_{n\times n}(\mathbb{C})$ כך ש- $$.A=P\cdot\mathbf{0}_{n\times n}\cdot P^{-1}=\mathbf{0}_{n\times n}$$ אם כן, כדוגמה נגדית נמצא פתרון לא טריוויאלי למשוואה $A^k=\mathbf{0}_{n\times n}$ עבור $n,k\in\mathbb{N}$ מסוימים. נבחר $n=k=2$ ומטריצה $$.A=\begin{pmatrix}
     0 & 1 \\
     0 & 0
     \end{pmatrix}$$ מתקיים $A^2=\mathbf{0}_{2\times 2}$, אך $A$ עצמה אינה לכסינה. כבר הראינו זאת בסעיף ב' של תרגיל -@exr-not-similar.
