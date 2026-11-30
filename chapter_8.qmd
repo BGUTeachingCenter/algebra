@@ -71,7 +71,7 @@ a_1^k & 0 & \cdots & 0 \\
     \end{aligned}$$ קיבלנו כי $V_{\lambda}=\mathop{\mathrm{N}}(\lambda I_n-A)$. בפרט, זהו תת-מרחב של $\mathbb{F}^n$.
 
 2.  לפי ההגדרה, $\lambda$ הוא ע\"ע של $A$ אם ורק אם קיים $v\neq\underline{0}$ כך ש- $Av=\lambda v$. התנאי האחרון בדיוק שקול לתנאי $V_{\lambda}\neq\Set{\underline{0}}$. לפי הסעיף הקודם ומשפט -@thm-invertible עבור המטריצה $\lambda I_n-A$, מתקיים: $$\begin{aligned}
-    V_{\lambda}\neq\Set{\underline{0}} &\iff \mathop{\mathrm{N}}(\lambda I_n-A)\neq {\underline{0}} \iff \text{אינה הפיכה} \, \lambda I_n-A \\
+    V_{\lambda}\neq\Set{\underline{0}} &\iff \mathop{\mathrm{N}}(\lambda I_n-A)\neq {\underline{0}} \iff \text{$\lambda I_n-A$ אינה הפיכה} \\
     &\iff \det(\lambda I_n-A)=0
     \end{aligned}$$
 
@@ -807,7 +807,7 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
 2.  לכל $k\in\mathbb{N}$ חשבו את $A^k$.
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
-1.  נחשב פולינום אופייני: $$\begin{aligned}
+1.  נחשב פולינום אופייני בפיתוח לפי שורה $2$: $$\begin{aligned}
     p_A(x)&=\det(xI_3-A)=\det\begin{pmatrix}
     x-5 & 2 & 2\\
     -2 & x-1 & 2\\
@@ -818,7 +818,7 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
     0 & x-3 & 3-x\\
     -2 & 2 & x-1
     \end{pmatrix} \\
-    &\underset{\text{פיתוח לפי שורה $2$}}=(x-3)\left((x-5)(x-1)+4\right)-(3-x)\left(2(x-5)+4\right) \\
+    &=(x-3)\left((x-5)(x-1)+4\right)-(3-x)\left(2(x-5)+4\right) \\
     &=(x-3)(x^2-6x+9+2x-10+4)=(x-1)(x-3)^2
     \end{aligned}$$ לכן, הע\"ע הם $\lambda_1=1,\,\lambda_2=3$ והריבויים האלגבריים הם $a_1=1,\,a_2=2$. נעבור למציאת בסיס לכל מרחב עצמי: $$\begin{aligned}
     V_1&=\mathop{\mathrm{N}}(I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
@@ -875,8 +875,7 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
     &=\begin{pmatrix}
     2\cdot 3^k-1 & 1-3^k & 1-3^k\\
     3^k-1 & 1 & 1-3^k\\
-    3^k-1
-    & 1-3^k & 1
+    3^k-1 & 1-3^k & 1
     \end{pmatrix}
     \end{aligned}$$
 :::
