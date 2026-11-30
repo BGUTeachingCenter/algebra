@@ -77,7 +77,7 @@ a_1^k & 0 & \cdots & 0 \\
     &\iff \det(\lambda I_n-A)=0
     \end{aligned}$$
 
- ◻
+ 
 :::
 ::: example
 נחזור לדוגמה -@exm-eigenvalues. הראינו כי $\lambda_1=1,\,\lambda_2=3$ הם ע\"ע של $A$, אבל איך ניתן היה למצוא אותם? ראשית נחשב את הדטרמיננטה של המטריצה $\lambda I_2-A$:
@@ -115,7 +115,7 @@ $$V_3=\mathop{\mathrm{N}}(3\cdot I_2-A)=\mathop{\mathrm{N}}\begin{pmatrix}
 ::: proof
 לפי משפט -@thm-invertible מתקיים: $$\text{$A$ אינה הפיכה} \iff \exists\thinspace v\neq\underline{0}\,:\,Av=\underline{0}=0\cdot v\iff \text{$0$
 הוא ע"ע של
-$A$}$$ ◻
+$A$}$$ 
 :::
 ::: definition
 תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$. נגדיר $p_A(x)=\det(x I_n-A)$ ונקרא לו הפולינום האופייני של $A$.
@@ -401,7 +401,7 @@ v_1 & v_2 & \cdots & v_n \\
 0 & \lambda_2 & \cdots & 0 \\
 \vdots & \vdots & \ddots & \vdots \\
 0 & 0 & \cdots & \lambda_n
-\end{pmatrix}$$ מכאן נובע כי לכל $1\leq i \leq n$ מתקיים $$.Av_i=\lambda_iv_i$$ בפרט, $B=\Set{v_1,...,v_n}$ הוא בסיס ל- $\mathbb{F}^n$ המורכב מוקטורים עצמיים של $A$. ◻
+\end{pmatrix}$$ מכאן נובע כי לכל $1\leq i \leq n$ מתקיים $$.Av_i=\lambda_iv_i$$ בפרט, $B=\Set{v_1,...,v_n}$ הוא בסיס ל- $\mathbb{F}^n$ המורכב מוקטורים עצמיים של $A$. 
 :::
 אם קיים בסיס של וקטורים עצמיים ל- $\mathbb{F}^n$, איך נמצא אותו? הרעיון הוא קודם כל למצוא בסיס לכל מרחב עצמי, ואחר כך לקחת איחוד של הבסיסים האלה. אבל מה מבטיח שנקבל בסיס בדרך זו? נוכיח את הטענה הבאה ואחר כך נקבל תשובה כמסקנה.
 
@@ -427,7 +427,7 @@ $$
 .\lambda_i v_i=\alpha_1 \lambda_i v_1+...+\alpha_{i-1}\lambda_i v_{i-1}
 $$ {#eq-eigenvalues-3}
 
-לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$.\underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $1\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם $j=1$, מהמשוואה $\underline{0}=\alpha_1(\lambda_1-\lambda_i)v_1$ מתקבלת סתירה, משום ש- $\alpha_1\neq 0$, $\lambda_1\neq\lambda_i$ ו- $v_1\neq\underline{0}$. אם $j\geq2$, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$, בסתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל. ◻
+לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$. \underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $1\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם $j=1$, מהמשוואה $\underline{0}=\alpha_1(\lambda_1-\lambda_i)v_1$ מתקבלת סתירה, משום ש- $\alpha_1\neq 0$, $\lambda_1\neq\lambda_i$ ו- $v_1\neq\underline{0}$. אם $j\geq2$, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$, בסתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל. 
 :::
 ::: definition
 לכל ע\"ע $\lambda_i\in\mathbb{F}$ של $A$, נסמן $g_i=\dim(V_{\lambda_i})$ ונקרא לו הריבוי הגיאומטרי של הע\"ע $\lambda_i$.
@@ -438,7 +438,7 @@ $$ {#eq-eigenvalues-3}
 ::: proof
 יהיו $\alpha_{11},...,\alpha_{1g_1},....,\alpha_{k1},...,\alpha_{kg_k}\in\mathbb{F}$ כך ש- $$.\alpha_{11} v_{11}+...+\alpha_{1g_1}v_{1g_1}+...+\alpha_{k1}v_{k1}+...+\alpha_{kg_k}v_{kg_k}=\underline{0}$$ לכל $1\leq i\leq k$ נסמן $$,w_i=\alpha_{i1}v_{i1}+...+\alpha_{ig_i}v_{ig_i}\in V_{\lambda_i}$$ ולפי ההנחה נקבל $$.w_1+...+w_k=\underline{0}$$
 
-לפי טענה -@prp-distinct-eigenvalues, בהכרח מתקיים $w_1=...=w_k=\underline{0}$ כי אחרת כל וקטור שאינו מתאפס הוא ו\"ע, וכך מתקבל סכום של וקטורים בת\"ל (ממרחבים עצמיים שונים) שמתאפס - סתירה. אבל לכל $1\leq i\leq k$ הקבוצה $B_i$ בת\"ל, ולכן השוויון $w_i=\underline{0}$ גורר $$.\alpha_{i1}=...=\alpha_{ig_i}=0$$ לסיכום, כל הסקלרים מתאפסים ולכן איחוד הבסיסים הוא אכן קבוצה בת\"ל. ◻
+לפי טענה -@prp-distinct-eigenvalues, בהכרח מתקיים $w_1=...=w_k=\underline{0}$ כי אחרת כל וקטור שאינו מתאפס הוא ו\"ע, וכך מתקבל סכום של וקטורים בת\"ל (ממרחבים עצמיים שונים) שמתאפס - סתירה. אבל לכל $1\leq i\leq k$ הקבוצה $B_i$ בת\"ל, ולכן השוויון $w_i=\underline{0}$ גורר $$.\alpha_{i1}=...=\alpha_{ig_i}=0$$ לסיכום, כל הסקלרים מתאפסים ולכן איחוד הבסיסים הוא אכן קבוצה בת\"ל. 
 :::
 ### אלגוריתם הלכסון
 
@@ -635,13 +635,13 @@ x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
 *& \cdots & * & * & \cdots & * \\
 \vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
 *& \cdots & * & * & \cdots & *
-\end{pmatrix}$$ זהו פולינום ממעלה $m_i=n-g_i$. ייתכן שהוא מתחלק ב- $(x-\lambda_i)$ וייתכן שלא, אבל בכל אופן המעריך של $x-\lambda_i$ בפיצול של $p_A(x)$ הוא לפחות $g_i$. כלומר מתקיים $$.g_i\leq a_i$$ ◻
+\end{pmatrix}$$ זהו פולינום ממעלה $m_i=n-g_i$. ייתכן שהוא מתחלק ב- $(x-\lambda_i)$ וייתכן שלא, אבל בכל אופן המעריך של $x-\lambda_i$ בפיצול של $p_A(x)$ הוא לפחות $g_i$. כלומר מתקיים $$.g_i\leq a_i$$ 
 :::
 ::: {.corollary #cor-simple-eigenvalue}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ עם ע\"ע $\lambda_i\in\mathbb{F}$. אם $a_i=1$, אז $g_i=1$.*
 :::
 ::: proof
-לפי טענה -@prp-geo-alg, מתקיים $$.g_i\leq a_i=1$$ בהכרח $1\leq g_i$ כי אחרת אין ו\"ע המתאים ל- $\lambda_i$ וזו סתירה. אם כן, נובע כי $g_i=1$. ◻
+לפי טענה -@prp-geo-alg, מתקיים $$.g_i\leq a_i=1$$ בהכרח $1\leq g_i$ כי אחרת אין ו\"ע המתאים ל- $\lambda_i$ וזו סתירה. אם כן, נובע כי $g_i=1$. 
 :::
 ::: exercise
 תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ עם ע\"ע שונים $\lambda_1,...,\lambda_n\in\mathbb{F}$. הוכיחו כי $A$ לכסינה.
@@ -766,7 +766,7 @@ x-a & b \\
     A^k&=A^{k-1}\cdot A=(PD^{k-1}P^{-1})(PDP^{-1})=P(D^{k-1}\cdot D)P^{-1}=PD^kP^{-1}
     \end{aligned}$$
 
- ◻
+ 
 :::
 ::: example
 שוב נחזור לדוגמה -@exm-eigenvalues. הפעם נרצה לחשב את $A^k$ עבור $k\in\mathbb{N}$ ו- $$.A=\begin{pmatrix}
@@ -981,7 +981,7 @@ p(A)&=A^2+3A+2I_2=\begin{pmatrix}
     0 & 0 & \cdots & \lambda_n
     \end{pmatrix}$$
 
- ◻
+ 
 :::
 ::: example
 נחזור למטריצה $$A=\begin{pmatrix}
