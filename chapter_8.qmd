@@ -60,12 +60,10 @@ a_1^k & 0 & \cdots & 0 \\
 
 1.  *$$V_{\lambda}=\mathop{\mathrm{N}}(\lambda I_n-A)$$ בפרט, $V_{\lambda}$ הוא תת-מרחב של $\mathbb{F}^n$.*
 
-2.  *$$\det(\lambda I_n-A)=0 \iff V_{\lambda}\neq\Set{\underline{0}} \iff \text{$\lambda$
-    הוא ע"ע של
-    $A$}$$*
+2.  *$$\det(\lambda I_n-A)=0 \iff V_{\lambda}\neq\Set{\underline{0}} \iff \text{$\lambda$ הוא ע"ע של $A$}$$*
 :::
 ::: proof
- 
+
 
 1.  לכל $v\in\mathbb{F}^n$ מתקיים: $$\begin{aligned}
     v\in V_{\lambda} &\iff Av=\lambda v \iff \lambda v-Av=\underline{0} \\
@@ -77,7 +75,7 @@ a_1^k & 0 & \cdots & 0 \\
     &\iff \det(\lambda I_n-A)=0
     \end{aligned}$$
 
- 
+
 :::
 ::: example
 נחזור לדוגמה -@exm-eigenvalues. הראינו כי $\lambda_1=1,\,\lambda_2=3$ הם ע\"ע של $A$, אבל איך ניתן היה למצוא אותם? ראשית נחשב את הדטרמיננטה של המטריצה $\lambda I_2-A$:
@@ -113,9 +111,7 @@ $$V_3=\mathop{\mathrm{N}}(3\cdot I_2-A)=\mathop{\mathrm{N}}\begin{pmatrix}
 תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$. הוכיחו כי $0$ הוא ע\"ע של $A$ אם ורק אם $A$ אינה הפיכה.
 :::
 ::: proof
-לפי משפט -@thm-invertible מתקיים: $$\text{$A$ אינה הפיכה} \iff \exists\thinspace v\neq\underline{0}\,:\,Av=\underline{0}=0\cdot v\iff \text{$0$
-הוא ע"ע של
-$A$}$$ 
+לפי משפט -@thm-invertible מתקיים: $$\text{$A$ אינה הפיכה} \iff \exists\thinspace v\neq\underline{0}\,:\,Av=\underline{0}=0\cdot v\iff \text{$0$ הוא ע"ע של $A$}$$
 :::
 ::: definition
 תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$. נגדיר $p_A(x)=\det(x I_n-A)$ ונקרא לו הפולינום האופייני של $A$.
@@ -235,7 +231,7 @@ V_5&=\mathop{\mathrm{N}}(5I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
 $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ נקראת לכסינה אם היא דומה למטריצה אלכסונית $D\in\mathbb{M}_{n\times n}(\mathbb{F})$, כלומר קיימת $P\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה כך ש- $$.A=PDP^{-1}$$
 :::
 ::: example
- 
+
 
 1.  המטריצה $$A=\begin{pmatrix}
     1 & 0 \\
@@ -312,11 +308,7 @@ $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ נקראת לכסינה אם היא ד�
 
 2.  זו מסקנה מהסעיף הקודם ותרגיל -@exr-similar-det. דטרמיננטות של מטריצות דומות הן שוות, ולכן $$.p_A(x)=\det(xI_n-A)=\det(xI_n-B)=p_B(x)$$
 
-3.  לפי הסעיף הקודם וטענה -@prp-eigen-det, נובע כי $$.\text{$\lambda$
-    הוא ע"ע של
-    $A$} \iff p_A(\lambda)=0 \iff p_B(\lambda)=0 \iff \text{$\lambda$
-    הוא ע"ע של
-    $B$}$$ כלומר: ל- $A,B$ יש אותם ע\"ע.
+3.  לפי הסעיף הקודם וטענה -@prp-eigen-det, נובע כי $$.\text{$\lambda$ הוא ע"ע של $A$} \iff p_A(\lambda)=0 \iff p_B(\lambda)=0 \iff \text{$\lambda$ הוא ע"ע של $B$}$$ כלומר: ל- $A,B$ יש אותם ע\"ע.
 :::
 ## משפט הלכסון ויישומו
 
@@ -401,7 +393,7 @@ v_1 & v_2 & \cdots & v_n \\
 0 & \lambda_2 & \cdots & 0 \\
 \vdots & \vdots & \ddots & \vdots \\
 0 & 0 & \cdots & \lambda_n
-\end{pmatrix}$$ מכאן נובע כי לכל $1\leq i \leq n$ מתקיים $$.Av_i=\lambda_iv_i$$ בפרט, $B=\Set{v_1,...,v_n}$ הוא בסיס ל- $\mathbb{F}^n$ המורכב מוקטורים עצמיים של $A$. 
+\end{pmatrix}$$ מכאן נובע כי לכל $1\leq i \leq n$ מתקיים $$.Av_i=\lambda_iv_i$$ בפרט, $B=\Set{v_1,...,v_n}$ הוא בסיס ל- $\mathbb{F}^n$ המורכב מוקטורים עצמיים של $A$.
 :::
 אם קיים בסיס של וקטורים עצמיים ל- $\mathbb{F}^n$, איך נמצא אותו? הרעיון הוא קודם כל למצוא בסיס לכל מרחב עצמי, ואחר כך לקחת איחוד של הבסיסים האלה. אבל מה מבטיח שנקבל בסיס בדרך זו? נוכיח את הטענה הבאה ואחר כך נקבל תשובה כמסקנה.
 
@@ -427,7 +419,7 @@ $$
 .\lambda_i v_i=\alpha_1 \lambda_i v_1+...+\alpha_{i-1}\lambda_i v_{i-1}
 $$ {#eq-eigenvalues-3}
 
-לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$.\underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $1\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם $j=1$, מהמשוואה $\underline{0}=\alpha_1(\lambda_1-\lambda_i)v_1$ מתקבלת סתירה, משום ש- $\alpha_1\neq 0$, $\lambda_1\neq\lambda_i$ ו- $v_1\neq\underline{0}$. אם $j\geq2$, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$, בסתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל. 
+לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$.\underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $1\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם $j=1$, מהמשוואה $\underline{0}=\alpha_1(\lambda_1-\lambda_i)v_1$ מתקבלת סתירה, משום ש- $\alpha_1\neq 0$, $\lambda_1\neq\lambda_i$ ו- $v_1\neq\underline{0}$. אם $j\geq2$, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$, בסתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל.
 :::
 ::: definition
 לכל ע\"ע $\lambda_i\in\mathbb{F}$ של $A$, נסמן $g_i=\dim(V_{\lambda_i})$ ונקרא לו הריבוי הגיאומטרי של הע\"ע $\lambda_i$.
@@ -438,7 +430,7 @@ $$ {#eq-eigenvalues-3}
 ::: proof
 יהיו $\alpha_{11},...,\alpha_{1g_1},....,\alpha_{k1},...,\alpha_{kg_k}\in\mathbb{F}$ כך ש- $$.\alpha_{11} v_{11}+...+\alpha_{1g_1}v_{1g_1}+...+\alpha_{k1}v_{k1}+...+\alpha_{kg_k}v_{kg_k}=\underline{0}$$ לכל $1\leq i\leq k$ נסמן $$,w_i=\alpha_{i1}v_{i1}+...+\alpha_{ig_i}v_{ig_i}\in V_{\lambda_i}$$ ולפי ההנחה נקבל $$.w_1+...+w_k=\underline{0}$$
 
-לפי טענה -@prp-distinct-eigenvalues, בהכרח מתקיים $w_1=...=w_k=\underline{0}$ כי אחרת כל וקטור שאינו מתאפס הוא ו\"ע, וכך מתקבל סכום של וקטורים בת\"ל (ממרחבים עצמיים שונים) שמתאפס - סתירה. אבל לכל $1\leq i\leq k$ הקבוצה $B_i$ בת\"ל, ולכן השוויון $w_i=\underline{0}$ גורר $$.\alpha_{i1}=...=\alpha_{ig_i}=0$$ לסיכום, כל הסקלרים מתאפסים ולכן איחוד הבסיסים הוא אכן קבוצה בת\"ל. 
+לפי טענה -@prp-distinct-eigenvalues, בהכרח מתקיים $w_1=...=w_k=\underline{0}$ כי אחרת כל וקטור שאינו מתאפס הוא ו\"ע, וכך מתקבל סכום של וקטורים בת\"ל (ממרחבים עצמיים שונים) שמתאפס - סתירה. אבל לכל $1\leq i\leq k$ הקבוצה $B_i$ בת\"ל, ולכן השוויון $w_i=\underline{0}$ גורר $$.\alpha_{i1}=...=\alpha_{ig_i}=0$$ לסיכום, כל הסקלרים מתאפסים ולכן איחוד הבסיסים הוא אכן קבוצה בת\"ל.
 :::
 ### אלגוריתם הלכסון
 
@@ -492,7 +484,7 @@ D&=\begin{pmatrix}
 סדר הופעת הע\"ע על האלכסון הראשי הוא שרירותי, וגם הסדר של הו\"ע הוא שרירותי. גם בחירת הבסיס לכל מרחב עצמי אינה יחידה. לכן, בהרבה מקרים אין תשובה יחידה ל- $D$ (אלא אם כן כל הע\"ע שווים). גם $P$ אינה יחידה בדרך כלל, אבל יש לשמור על עקביות ביחס לסדר הע\"ע לאורך האלכסון הראשי של $D$.
 :::
 ::: example
- 
+
 
 1.  נחזור לדוגמה -@exm-no-split: $$A=\begin{pmatrix}
     0 & -1 \\
@@ -601,7 +593,7 @@ D&=\begin{pmatrix}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ עם ע\"ע $\lambda_1,...,\lambda_k\in\mathbb{F}$. לכל $1\leq i\leq k$ מתקיים $$.g_i\leq a_i$$*
 :::
 ::: proof
-יהי $1\leq i\leq k$. קיים בסיס $$B_i=\Set{v_{i1},...,v_{ig_i}}$$ למרחב העצמי $V_{\lambda_i}$. אם $g_i=n$, אז $V_{\lambda_i}=\mathbb{F}^n$, ולכן לכל $v\in\mathbb{F}^n$ מתקיים $Av=\lambda_i v$. מכאן $A=\lambda_i I_n$, ולכן $$p_A(x)=\det(xI_n-A)=\det((x-\lambda_i)I_n)=(x-\lambda_i)^n.$$
+יהי $1\leq i\leq k$. קיים בסיס $$B_i=\Set{v_{i1},...,v_{ig_i}}$$ למרחב העצמי $V_{\lambda_i}$. אם $g_i=n$, אז $V_{\lambda_i}=\mathbb{F}^n$, ולכן לכל $v\in\mathbb{F}^n$ מתקיים $Av=\lambda_i v$. מכאן $A=\lambda_i I_n$, ולכן $$.p_A(x)=\det(xI_n-A)=\det((x-\lambda_i)I_n)=(x-\lambda_i)^n$$
 לכן $a_i=n=g_i$.
 
 כעת נניח כי $g_i<n$, ונשלים את $B_i$ לבסיס $B'_i$ לכל $\mathbb{F}^n$ ע\"י הוספת וקטורים $w_1,...,w_{m_i}$ כאשר $m_i=n-g_i$. נסמן $A'=[T_A]_{B'_i}^{B'_i}$. מתקיים $$[T_A]_{B'_i}^{B'_i}=\begin{pmatrix}
@@ -637,13 +629,13 @@ x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
 *& \cdots & * & * & \cdots & * \\
 \vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
 *& \cdots & * & * & \cdots & *
-\end{pmatrix}$$ זהו פולינום ממעלה $m_i=n-g_i$. ייתכן שהוא מתחלק ב- $(x-\lambda_i)$ וייתכן שלא, אבל בכל אופן המעריך של $x-\lambda_i$ בפיצול של $p_A(x)$ הוא לפחות $g_i$. כלומר מתקיים $$.g_i\leq a_i$$ 
+\end{pmatrix}$$ זהו פולינום ממעלה $m_i=n-g_i$. ייתכן שהוא מתחלק ב- $(x-\lambda_i)$ וייתכן שלא, אבל בכל אופן המעריך של $x-\lambda_i$ בפיצול של $p_A(x)$ הוא לפחות $g_i$. כלומר מתקיים $$.g_i\leq a_i$$
 :::
 ::: {.corollary #cor-simple-eigenvalue}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ עם ע\"ע $\lambda_i\in\mathbb{F}$. אם $a_i=1$, אז $g_i=1$.*
 :::
 ::: proof
-לפי טענה -@prp-geo-alg, מתקיים $$.g_i\leq a_i=1$$ בהכרח $1\leq g_i$ כי אחרת אין ו\"ע המתאים ל- $\lambda_i$ וזו סתירה. אם כן, נובע כי $g_i=1$. 
+לפי טענה -@prp-geo-alg, מתקיים $$.g_i\leq a_i=1$$ בהכרח $1\leq g_i$ כי אחרת אין ו\"ע המתאים ל- $\lambda_i$ וזו סתירה. אם כן, נובע כי $g_i=1$.
 :::
 ::: exercise
 תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ עם ע\"ע שונים $\lambda_1,...,\lambda_n\in\mathbb{F}$. הוכיחו כי $A$ לכסינה.
@@ -663,7 +655,7 @@ x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
 ::: proof
 כפי שכבר תיארנו בשלב 2 של אלגוריתם הלכסון, שילוב שני התנאים מספיק כדי להבטיח ש- $A$ לכסינה. נדגיש שוב: איחוד הבסיסים של המרחבים העצמיים הוא קבוצה בת\"ל (לפי מסקנה -@cor-eigenspace-union) המורכבת מ- $$\sum_{i=1}^k g_i=\sum_{i=1}^k a_i=n$$ וקטורים עצמיים. לכן, זהו בסיס ל- $\mathbb{F}^n$ לפי משפט \"שלישי חינם\", ומכאן נובע כי $A$ לכסינה לפי משפט הלכסון.
 
-כדי להראות ששני התנאים הכרחיים, נניח כי $A$ לכסינה. כלומר קיימות $P\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה ו- $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ אלכסונית כך ש- $$.A=PDP^{-1}$$ לפי טענה -@prp-char-poly מתקיים $p_A(x)=p_D(x)$. האלכסון של $D$ מורכב מהערכים העצמיים $\lambda_1,...,\lambda_k$, כאשר כל $\lambda_i$ מופיע $a_i$ פעמים, ולכן $$p_D(x)=\prod_{i=1}^k (x-\lambda_i)^{a_i}$$ עמודות $P$ המתאימות להופעות של $\lambda_i$ על האלכסון של $D$ נותנות $a_i$ וקטורים עצמיים בת\"ל ב- $V_{\lambda_i}$, ולכן $g_i\geq a_i$. יחד עם הטענה הקודמת $g_i\leq a_i$ מתקבל $g_i=a_i$. 
+כדי להראות ששני התנאים הכרחיים, נניח כי $A$ לכסינה. כלומר קיימות $P\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה ו- $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ אלכסונית כך ש- $$.A=PDP^{-1}$$ לפי טענה -@prp-char-poly מתקיים $p_A(x)=p_D(x)$. האלכסון של $D$ מורכב מהערכים העצמיים $\lambda_1,...,\lambda_k$, כאשר כל $\lambda_i$ מופיע $a_i$ פעמים, ולכן $$p_D(x)=\prod_{i=1}^k (x-\lambda_i)^{a_i}$$ עמודות $P$ המתאימות להופעות של $\lambda_i$ על האלכסון של $D$ נותנות $a_i$ וקטורים עצמיים בת\"ל ב- $V_{\lambda_i}$, ולכן $g_i\geq a_i$. יחד עם הטענה הקודמת $g_i\leq a_i$ מתקבל $g_i=a_i$.
 :::
 ::: exercise
 לאילו $a,b\in\mathbb{R}$ המטריצה $$A=\begin{pmatrix}
@@ -768,7 +760,7 @@ x-a & b \\
     A^k&=A^{k-1}\cdot A=(PD^{k-1}P^{-1})(PDP^{-1})=P(D^{k-1}\cdot D)P^{-1}=PD^kP^{-1}
     \end{aligned}$$
 
- 
+
 :::
 ::: example
 שוב נחזור לדוגמה -@exm-eigenvalues. הפעם נרצה לחשב את $A^k$ עבור $k\in\mathbb{N}$ ו- $$.A=\begin{pmatrix}
@@ -983,7 +975,7 @@ p(A)&=A^2+3A+2I_2=\begin{pmatrix}
     0 & 0 & \cdots & \lambda_n
     \end{pmatrix}$$
 
- 
+
 :::
 ::: example
 נחזור למטריצה $$A=\begin{pmatrix}
