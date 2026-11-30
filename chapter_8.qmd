@@ -427,7 +427,7 @@ $$
 .\lambda_i v_i=\alpha_1 \lambda_i v_1+...+\alpha_{i-1}\lambda_i v_{i-1}
 $$ {#eq-eigenvalues-3}
 
-לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$. \underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $1\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם $j=1$, מהמשוואה $\underline{0}=\alpha_1(\lambda_1-\lambda_i)v_1$ מתקבלת סתירה, משום ש- $\alpha_1\neq 0$, $\lambda_1\neq\lambda_i$ ו- $v_1\neq\underline{0}$. אם $j\geq2$, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$, בסתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל. 
+לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$.\underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $1\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם $j=1$, מהמשוואה $\underline{0}=\alpha_1(\lambda_1-\lambda_i)v_1$ מתקבלת סתירה, משום ש- $\alpha_1\neq 0$, $\lambda_1\neq\lambda_i$ ו- $v_1\neq\underline{0}$. אם $j\geq2$, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$, בסתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל. 
 :::
 ::: definition
 לכל ע\"ע $\lambda_i\in\mathbb{F}$ של $A$, נסמן $g_i=\dim(V_{\lambda_i})$ ונקרא לו הריבוי הגיאומטרי של הע\"ע $\lambda_i$.
