@@ -337,7 +337,7 @@ $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ נקראת לכסינה אם היא ד�
 0 & \lambda_2 & \cdots & 0 \\
 \vdots & \vdots & \ddots & \vdots \\
 0 & 0 & \cdots & \lambda_n
-\end{pmatrix}$$ זו מטריצה אלכסונית. נשתמש במסקנה -@cor-rep-similar: $$A=[T_A]_E^E=[I]_E^B[T_A]_B^B([I]_E^B)^{-1}$$ נסמן $P=[I]_E^B,\,D=[T]_B^B$. קיבלנו כי $A=PDP^{-1}$ בנוסף, מתקיים $$.P=[I]_E^B=
+\end{pmatrix}$$ זו מטריצה אלכסונית. נשתמש במסקנה -@cor-rep-similar: $$A=[T_A]_E^E=[I]_E^B[T_A]_B^B([I]_E^B)^{-1}$$ נסמן $P=[I]_E^B,\,D=[T_A]_B^B$. קיבלנו כי $A=PDP^{-1}$ בנוסף, מתקיים $$.P=[I]_E^B=
 \left(
 \begin{array}{cccc}
 \big| & \big| &        & \big| \\
@@ -599,7 +599,10 @@ D&=\begin{pmatrix}
 *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ עם ע\"ע $\lambda_1,...,\lambda_k\in\mathbb{F}$. לכל $1\leq i\leq k$ מתקיים $$.g_i\leq a_i$$*
 :::
 ::: proof
-יהי $1\leq i\leq k$. קיים בסיס $$B_i=\Set{v_{i1},...,v_{ig_i}}$$ למרחב העצמי $V_{\lambda_i}$. אם $g_i<n$, נשלים את $B_i$ לבסיס $B'_i$ לכל $\mathbb{F}^n$ ע\"י הוספת וקטורים $w_1,...,w_{m_i}$ כאשר $m_i=n-g_i$. נסמן $A'=[T_A]_{B'_i}^{B'_i}$. מתקיים $$[T_A]_{B'_i}^{B'_i}=\begin{pmatrix}
+יהי $1\leq i\leq k$. קיים בסיס $$B_i=\Set{v_{i1},...,v_{ig_i}}$$ למרחב העצמי $V_{\lambda_i}$. אם $g_i=n$, אז $V_{\lambda_i}=\mathbb{F}^n$, ולכן לכל $v\in\mathbb{F}^n$ מתקיים $Av=\lambda_i v$. מכאן $A=\lambda_i I_n$, ולכן $$p_A(x)=\det(xI_n-A)=\det((x-\lambda_i)I_n)=(x-\lambda_i)^n.$$
+לכן $a_i=n=g_i$.
+
+כעת נניח כי $g_i<n$, ונשלים את $B_i$ לבסיס $B'_i$ לכל $\mathbb{F}^n$ ע\"י הוספת וקטורים $w_1,...,w_{m_i}$ כאשר $m_i=n-g_i$. נסמן $A'=[T_A]_{B'_i}^{B'_i}$. מתקיים $$[T_A]_{B'_i}^{B'_i}=\begin{pmatrix}
 \lambda_i & \cdots & 0 & * & \cdots & * \\
 \vdots & \ddots & \vdots & \vdots &\ddots & \vdots \\
 0 & \cdots & \lambda_i & * & \cdots & * \\
@@ -658,11 +661,7 @@ x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
 ::: proof
 כפי שכבר תיארנו בשלב 2 של אלגוריתם הלכסון, שילוב שני התנאים מספיק ללכסינות $A$. נדגיש שוב: איחוד הבסיסים של המרחבים העצמיים הוא קבוצה בת\"ל (לפי מסקנה -@cor-eigenspace-union) המורכבת מ- $$\sum_{i=1}^k g_i=\sum_{i=1}^k a_i=n$$ וקטורים עצמיים. לכן, זהו בסיס ל- $\mathbb{F}^n$ לפי משפט \"שלישי חינם\", ומכאן נובע כי $A$ לכסינה לפי משפט הלכסון.
 
-כדי להראות ששני התנאים הכרחיים, נניח כי $A$ לכסינה. כלומר קיימות $P\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה ו- $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ אלכסונית כך ש- $$.A=PDP^{-1}$$ לפי טענה -@prp-char-poly מתקיים $$,p_A(x)=p_D(x)=\det\begin{pmatrix}
-x-\lambda_1 & \cdots & 0 \\
-\vdots & \ddots & 0 \\
-0 & \cdots & x-\lambda_k
-\end{pmatrix}=(x-\lambda_1)^{a_1}\cdots(x-\lambda_k)^{a_k}$$ כאשר לכל $1\leq i\leq k$ הריבוי האלגברי $a_i$ הוא מספר ההופעות של $\lambda_i$ על האלכסון הראשי של $D$. עמודות $P$ המתאימות להופעות של $\lambda_i$ על האלכסון של $D$ נותנות $a_i$ וקטורים עצמיים בת\"ל ב- $V_{\lambda_i}$, ולכן $g_i\geq a_i$. יחד עם הטענה הקודמת $g_i\leq a_i$ מתקבל $g_i=a_i$. ◻
+כדי להראות ששני התנאים הכרחיים, נניח כי $A$ לכסינה. כלומר קיימות $P\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה ו- $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ אלכסונית כך ש- $$.A=PDP^{-1}$$ לפי טענה -@prp-char-poly מתקיים $p_A(x)=p_D(x)$. האלכסון של $D$ מורכב מהערכים העצמיים $\lambda_1,...,\lambda_k$, כאשר כל $\lambda_i$ מופיע $a_i$ פעמים, ולכן $$p_D(x)=\prod_{i=1}^k (x-\lambda_i)^{a_i}$$ עמודות $P$ המתאימות להופעות של $\lambda_i$ על האלכסון של $D$ נותנות $a_i$ וקטורים עצמיים בת\"ל ב- $V_{\lambda_i}$, ולכן $g_i\geq a_i$. יחד עם הטענה הקודמת $g_i\leq a_i$ מתקבל $g_i=a_i$. ◻
 :::
 ::: exercise
 לאילו $a,b\in\mathbb{R}$ המטריצה $$A=\begin{pmatrix}
