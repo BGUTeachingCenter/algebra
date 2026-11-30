@@ -66,14 +66,14 @@ a_1^k & 0 & \cdots & 0 \\
 
 
 א.  לכל $v\in\mathbb{F}^n$ מתקיים: $$\begin{aligned}
-    v\in V_{\lambda} &\iff Av=\lambda v \iff \lambda v-Av=\underline{0} \\
-    &\iff (\lambda I_n-A)v=\underline{0} \iff v\in\mathop{\mathrm{N}}(\lambda I_n-A)
-    \end{aligned}$$ קיבלנו כי $V_{\lambda}=\mathop{\mathrm{N}}(\lambda I_n-A)$. בפרט, זהו תת-מרחב של $\mathbb{F}^n$.
+v\in V_{\lambda} &\iff Av=\lambda v \iff \lambda v-Av=\underline{0} \\
+&\iff (\lambda I_n-A)v=\underline{0} \iff v\in\mathop{\mathrm{N}}(\lambda I_n-A)
+\end{aligned}$$ קיבלנו כי $V_{\lambda}=\mathop{\mathrm{N}}(\lambda I_n-A)$. בפרט, זהו תת-מרחב של $\mathbb{F}^n$.
 
 ב.  לפי ההגדרה, $\lambda$ הוא ע\"ע של $A$ אם ורק אם קיים $v\neq\underline{0}$ כך ש- $Av=\lambda v$. התנאי האחרון בדיוק שקול לתנאי $V_{\lambda}\neq\Set{\underline{0}}$. לפי הסעיף הקודם ומשפט -@thm-invertible עבור המטריצה $\lambda I_n-A$, מתקיים: $$\begin{aligned}
-    V_{\lambda}\neq\Set{\underline{0}} &\iff \mathop{\mathrm{N}}(\lambda I_n-A)\neq {\underline{0}} \iff \text{$\lambda I_n-A$ אינה הפיכה} \\
-    &\iff \det(\lambda I_n-A)=0
-    \end{aligned}$$
+V_{\lambda}\neq\Set{\underline{0}} &\iff \mathop{\mathrm{N}}(\lambda I_n-A)\neq {\underline{0}} \iff \text{$\lambda I_n-A$ אינה הפיכה} \\
+&\iff \det(\lambda I_n-A)=0
+\end{aligned}$$
 
 
 :::
@@ -234,53 +234,53 @@ $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ נקראת לכסינה אם היא ד�
 
 
 א.  המטריצה $$A=\begin{pmatrix}
-    1 & 0 \\
-    1 & 2  
-    \end{pmatrix}$$ היא לכסינה כי עבור המטריצות $$D=\begin{pmatrix}
-    1 & 0 \\
-    0 & 2  
-    \end{pmatrix},\quad P=\begin{pmatrix}
-    1 & 0 \\
-    -1 & 1  
-    \end{pmatrix}$$ מתקיים $$.PDP^{-1}=\begin{pmatrix}
-    1 & 0 \\
-    -1 & 1  
-    \end{pmatrix}\begin{pmatrix}
-    1 & 0 \\
-    0 & 2  
-    \end{pmatrix}\begin{pmatrix}
-    1 & 0 \\
-    1 & 1  
-    \end{pmatrix}=A$$
+1 & 0 \\
+1 & 2  
+\end{pmatrix}$$ היא לכסינה כי עבור המטריצות $$D=\begin{pmatrix}
+1 & 0 \\
+0 & 2  
+\end{pmatrix},\quad P=\begin{pmatrix}
+1 & 0 \\
+-1 & 1  
+\end{pmatrix}$$ מתקיים $$.PDP^{-1}=\begin{pmatrix}
+1 & 0 \\
+-1 & 1  
+\end{pmatrix}\begin{pmatrix}
+1 & 0 \\
+0 & 2  
+\end{pmatrix}\begin{pmatrix}
+1 & 0 \\
+1 & 1  
+\end{pmatrix}=A$$
 
 ב.  בדוגמה -@exm-similar ראינו כי $$A=\begin{pmatrix}
-    2 & -1 \\
-    -1 & 2
-    \end{pmatrix},\quad B=\begin{pmatrix}
-    3 & 0 \\
-    -1 & 1
-    \end{pmatrix}$$ דומות זו לזו לפי הקשר $$A=PBP^{-1}$$ עבור $$.P=\begin{pmatrix}
-    1 & 1 \\
-    0 & 1
-    \end{pmatrix}$$ כעת נראה ששתיהן לכסינות, ולמעשה הן דומות למטריצה האלכסונית הבאה: $$D=\begin{pmatrix}
-    3 & 0 \\
-    0 & 1
-    \end{pmatrix}$$ עבור $$P_2=\begin{pmatrix}
-    2 & 0 \\
-    -1 & 1
-    \end{pmatrix}$$ מתקיים $$.P_2DP_2^{-1}=\begin{pmatrix}
-    2 & 0 \\
-    -1 & 1
-    \end{pmatrix}\begin{pmatrix}
-    3 & 0 \\
-    0 & 1
-    \end{pmatrix}\begin{pmatrix}
-    \frac{1}{2} & 0 \\
-    \frac{1}{2} & 1
-    \end{pmatrix}=\begin{pmatrix}
-    3 & 0 \\
-    -1 & 1
-    \end{pmatrix}=B$$ קיבלנו כי $B$ לכסינה. כעת נציב $B=P_2DP_2^{-1}$ בקשר הדמיון בין $A$ ל- $B$ ונקבל $$.A=PBP^{-1}=P(P_2DP_2^{-1})P^{-1}=(PP_2)D(PP_2)^{-1}$$ זה מראה כי $A$ גם לכסינה, ומתקיים $A=P_1DP_1^{-1}$ כאשר $P_1=PP_2$ (מטריצה הפיכה כמכפלה של מטריצות הפיכות). יתר על כן, למטריצות $A,B$ יש בדיוק אותם ע\"ע, והם מופיעים לאורך האלכסון הראשי של $D$: $\lambda_1=3,\lambda_2=1$. יחד עם זאת, המרחבים העצמיים שונים. עבור $A$ העמודות של $PP_2$ הן ו\"ע, כלומר $\begin{pmatrix}1\\-1\end{pmatrix},\begin{pmatrix}1\\1\end{pmatrix}$ בהתאמה ל- $\lambda_1=3,\lambda_2=1$. עבור $B$ העמודות של $P_2$ הן ו\"ע, וקל לראות כי $$.\begin{pmatrix}2\\-1\end{pmatrix}\notin\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\-1\end{pmatrix}\right),\quad \begin{pmatrix}0\\1\end{pmatrix}\notin\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\1\end{pmatrix}\right)$$
+2 & -1 \\
+-1 & 2
+\end{pmatrix},\quad B=\begin{pmatrix}
+3 & 0 \\
+-1 & 1
+\end{pmatrix}$$ דומות זו לזו לפי הקשר $$A=PBP^{-1}$$ עבור $$.P=\begin{pmatrix}
+1 & 1 \\
+0 & 1
+\end{pmatrix}$$ כעת נראה ששתיהן לכסינות, ולמעשה הן דומות למטריצה האלכסונית הבאה: $$D=\begin{pmatrix}
+3 & 0 \\
+0 & 1
+\end{pmatrix}$$ עבור $$P_2=\begin{pmatrix}
+2 & 0 \\
+-1 & 1
+\end{pmatrix}$$ מתקיים $$.P_2DP_2^{-1}=\begin{pmatrix}
+2 & 0 \\
+-1 & 1
+\end{pmatrix}\begin{pmatrix}
+3 & 0 \\
+0 & 1
+\end{pmatrix}\begin{pmatrix}
+\frac{1}{2} & 0 \\
+\frac{1}{2} & 1
+\end{pmatrix}=\begin{pmatrix}
+3 & 0 \\
+-1 & 1
+\end{pmatrix}=B$$ קיבלנו כי $B$ לכסינה. כעת נציב $B=P_2DP_2^{-1}$ בקשר הדמיון בין $A$ ל- $B$ ונקבל $$.A=PBP^{-1}=P(P_2DP_2^{-1})P^{-1}=(PP_2)D(PP_2)^{-1}$$ זה מראה כי $A$ גם לכסינה, ומתקיים $A=P_1DP_1^{-1}$ כאשר $P_1=PP_2$ (מטריצה הפיכה כמכפלה של מטריצות הפיכות). יתר על כן, למטריצות $A,B$ יש בדיוק אותם ע\"ע, והם מופיעים לאורך האלכסון הראשי של $D$: $\lambda_1=3,\lambda_2=1$. יחד עם זאת, המרחבים העצמיים שונים. עבור $A$ העמודות של $PP_2$ הן ו\"ע, כלומר $\begin{pmatrix}1\\-1\end{pmatrix},\begin{pmatrix}1\\1\end{pmatrix}$ בהתאמה ל- $\lambda_1=3,\lambda_2=1$. עבור $B$ העמודות של $P_2$ הן ו\"ע, וקל לראות כי $$.\begin{pmatrix}2\\-1\end{pmatrix}\notin\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\-1\end{pmatrix}\right),\quad \begin{pmatrix}0\\1\end{pmatrix}\notin\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\1\end{pmatrix}\right)$$
 :::
 הדוגמה לעיל מעידה על תכונה כללית של יחס הדמיון בין מטריצות: טרנזיטיביות. הכוונה המדויקת תובהר בתרגיל הבא:
 
@@ -487,105 +487,105 @@ D&=\begin{pmatrix}
 
 
 א.  נחזור לדוגמה -@exm-no-split: $$A=\begin{pmatrix}
-    0 & -1 \\
-    1 & 0
-    \end{pmatrix}$$ הע\"ע הם $\lambda_{1,2}=\pm i$, ולכן ניתן ללכסן את $A$ רק מעל $\mathbb{C}$. כבר מצאנו בסיס לכל מרחב עצמי, ולכן נבחר את הו\"ע הבאים: $$v_1=\begin{pmatrix}1\\-i\end{pmatrix},\quad v_2=\begin{pmatrix}1\\i\end{pmatrix}$$ הריבוי הגיאומטרי של כל ע\"ע הוא $1$, וזה גם הריבוי האלגברי כי מתקיים $$.p_A(x)=x^2+1=(x-i)(x+i)$$ קיבלנו כי $A$ לכסינה. יש בסיס $B=\Set{v_1,v_2}$ של ו\"ע, ובהתאם אליו נקבל $$.P=\begin{pmatrix}
-    1 & 1 \\
-    -i & i
-    \end{pmatrix},\quad D=\begin{pmatrix}
-    i & 0 \\
-    0 & -i
-    \end{pmatrix}$$ ניתן לבדוק ישירות כי $A=PDP^{-1}$.
+0 & -1 \\
+1 & 0
+\end{pmatrix}$$ הע\"ע הם $\lambda_{1,2}=\pm i$, ולכן ניתן ללכסן את $A$ רק מעל $\mathbb{C}$. כבר מצאנו בסיס לכל מרחב עצמי, ולכן נבחר את הו\"ע הבאים: $$v_1=\begin{pmatrix}1\\-i\end{pmatrix},\quad v_2=\begin{pmatrix}1\\i\end{pmatrix}$$ הריבוי הגיאומטרי של כל ע\"ע הוא $1$, וזה גם הריבוי האלגברי כי מתקיים $$.p_A(x)=x^2+1=(x-i)(x+i)$$ קיבלנו כי $A$ לכסינה. יש בסיס $B=\Set{v_1,v_2}$ של ו\"ע, ובהתאם אליו נקבל $$.P=\begin{pmatrix}
+1 & 1 \\
+-i & i
+\end{pmatrix},\quad D=\begin{pmatrix}
+i & 0 \\
+0 & -i
+\end{pmatrix}$$ ניתן לבדוק ישירות כי $A=PDP^{-1}$.
 
 ב.  נסתכל על $$.A=\begin{pmatrix}
-    1 & 1 & 1\\
-    1 & 1 & 1\\
-    1 & 1 & 1
-    \end{pmatrix}$$ נחשב פולינום אופייני: $$\begin{aligned}
-    p_A(x)&=\det(xI_3-A)\\
-    &=\det\begin{pmatrix}
-    x-1 & -1 & -1\\
-    -1 & x-1 & -1\\
-    -1 & -1 & x-1
-    \end{pmatrix}=\det\begin{pmatrix}
-    x-1 & -1 & -1\\
-    -1 & x-1 & -1\\
-    0 & -x & x
-    \end{pmatrix}\\
-    &=x\cdot\det\begin{pmatrix}
-    x-1 & -1\\
-    -1 & -1
-    \end{pmatrix}+x\cdot\det\begin{pmatrix}
-    x-1 & -1\\
-    -1 & x-1
-    \end{pmatrix}\\
-    &=x(-x)+x(x^2-2x)=x(x^2-3x)=x^2(x-3)
-    \end{aligned}$$ לכן, הע\"ע הם $\lambda_1=0,\,\lambda_2=3$ והריבויים האלגבריים המתאימים הם $a_1=2,\,a_2=1$. כדי לקבוע אם $A$ לכסינה מעל $\mathbb{R}$, נמצא את המרחבים העצמיים:
+1 & 1 & 1\\
+1 & 1 & 1\\
+1 & 1 & 1
+\end{pmatrix}$$ נחשב פולינום אופייני: $$\begin{aligned}
+p_A(x)&=\det(xI_3-A)\\
+&=\det\begin{pmatrix}
+x-1 & -1 & -1\\
+-1 & x-1 & -1\\
+-1 & -1 & x-1
+\end{pmatrix}=\det\begin{pmatrix}
+x-1 & -1 & -1\\
+-1 & x-1 & -1\\
+0 & -x & x
+\end{pmatrix}\\
+&=x\cdot\det\begin{pmatrix}
+x-1 & -1\\
+-1 & -1
+\end{pmatrix}+x\cdot\det\begin{pmatrix}
+x-1 & -1\\
+-1 & x-1
+\end{pmatrix}\\
+&=x(-x)+x(x^2-2x)=x(x^2-3x)=x^2(x-3)
+\end{aligned}$$ לכן, הע\"ע הם $\lambda_1=0,\,\lambda_2=3$ והריבויים האלגבריים המתאימים הם $a_1=2,\,a_2=1$. כדי לקבוע אם $A$ לכסינה מעל $\mathbb{R}$, נמצא את המרחבים העצמיים:
 
-    $$\begin{aligned}
-    V_0&=\mathop{\mathrm{N}}(0\cdot I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
-    -1 & -1 & -1\\
-    -1 & -1 & -1\\
-    -1 & -1 & -1
-    \end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
-    1 & 1 & 1\\
-    0 & 0 & 0\\
-    0 & 0 & 0
-    \end{pmatrix}\\
-    &=\mathop{\mathrm{Span}}\left(\begin{pmatrix}-1\\1\\0\end{pmatrix},\begin{pmatrix}-1\\0\\1\end{pmatrix}\right)
-    \end{aligned}$$ מכאן $g_1=a_1=2$. נעבור למרחב העצמי הבא ונבצע דירוג קנוני כדי למצוא בסיס: $$\begin{aligned}
-    V_3&=\mathop{\mathrm{N}}(3I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
-    2 & -1 & -1\\
-    -1 & 2 & -1\\
-    -1 & -1 & 2
-    \end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
-    1 & 0 & -1\\
-    0 & 1 & -1\\
-    0 & 0 & 0
-    \end{pmatrix}\\
-    &=\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\1\\1\end{pmatrix}\right)
-    \end{aligned}$$ מכאן $g_2=a_2=1$. אז קיבלנו כי כל הע\"ע ממשיים והריבויים הגיאומטריים שווים לריבויים האלגבריים המתאימים, ולכן $A$ לכסינה מעל $\mathbb{R}$. אחת האפשרויות ללכסון מתקבלת לפי הסדר שבו כבר כתבנו את הוקטורים העצמיים: $$P=\begin{pmatrix}
-    -1 & -1 & 1\\
-    1 & 0 & 1\\
-    0 & 1 & 1
-    \end{pmatrix}\quad,\quad D=\begin{pmatrix}
-    0 & 0 & 0\\
-    0 & 0 & 0\\
-    0 & 0 & 3
-    \end{pmatrix}$$
+$$\begin{aligned}
+V_0&=\mathop{\mathrm{N}}(0\cdot I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
+-1 & -1 & -1\\
+-1 & -1 & -1\\
+-1 & -1 & -1
+\end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
+1 & 1 & 1\\
+0 & 0 & 0\\
+0 & 0 & 0
+\end{pmatrix}\\
+&=\mathop{\mathrm{Span}}\left(\begin{pmatrix}-1\\1\\0\end{pmatrix},\begin{pmatrix}-1\\0\\1\end{pmatrix}\right)
+\end{aligned}$$ מכאן $g_1=a_1=2$. נעבור למרחב העצמי הבא ונבצע דירוג קנוני כדי למצוא בסיס: $$\begin{aligned}
+V_3&=\mathop{\mathrm{N}}(3I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
+2 & -1 & -1\\
+-1 & 2 & -1\\
+-1 & -1 & 2
+\end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
+1 & 0 & -1\\
+0 & 1 & -1\\
+0 & 0 & 0
+\end{pmatrix}\\
+&=\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\1\\1\end{pmatrix}\right)
+\end{aligned}$$ מכאן $g_2=a_2=1$. אז קיבלנו כי כל הע\"ע ממשיים והריבויים הגיאומטריים שווים לריבויים האלגבריים המתאימים, ולכן $A$ לכסינה מעל $\mathbb{R}$. אחת האפשרויות ללכסון מתקבלת לפי הסדר שבו כבר כתבנו את הוקטורים העצמיים: $$P=\begin{pmatrix}
+-1 & -1 & 1\\
+1 & 0 & 1\\
+0 & 1 & 1
+\end{pmatrix}\quad,\quad D=\begin{pmatrix}
+0 & 0 & 0\\
+0 & 0 & 0\\
+0 & 0 & 3
+\end{pmatrix}$$
 
-    כל סדר אחר אפשרי, ובלבד שסדר העמודות של $P$ תואם לסדר הע\"ע על האלכסון של $D$. למשל: $$P'=\begin{pmatrix}
-    1 & -1 & -1\\
-    1 & 1 & 0\\
-    1 & 0 & 1
-    \end{pmatrix}\quad,\quad D'=\begin{pmatrix}
-    3 & 0 & 0\\
-    0 & 0 & 0\\
-    0 & 0 & 0
-    \end{pmatrix}$$
+כל סדר אחר אפשרי, ובלבד שסדר העמודות של $P$ תואם לסדר הע\"ע על האלכסון של $D$. למשל: $$P'=\begin{pmatrix}
+1 & -1 & -1\\
+1 & 1 & 0\\
+1 & 0 & 1
+\end{pmatrix}\quad,\quad D'=\begin{pmatrix}
+3 & 0 & 0\\
+0 & 0 & 0\\
+0 & 0 & 0
+\end{pmatrix}$$
 
-    מקובל לכתוב בסמיכות ו\"ע המתאימים לאותו ע\"ע.
+מקובל לכתוב בסמיכות ו\"ע המתאימים לאותו ע\"ע.
 
 ג.  נראה שהמטריצה הבאה אינה לכסינה (לא מעל $\mathbb{R}$ ולא מעל $\mathbb{C}$): $$A=\begin{pmatrix}
-    2 & 1 & 0 \\
-    0 & 2 & 1 \\
-    0 & 0 & 3
-    \end{pmatrix}$$ נחשב פולינום אופייני: $$p_A(x)=\det(xI_3-A)=\det\begin{pmatrix}
-    x-2 & -1 & 0 \\
-    0 & x-2 & -1 \\
-    0 & 0 & x-3
-    \end{pmatrix}=(x-2)^2(x-3)$$ הע\"ע הם $\lambda_1=2,\,\lambda_2=3$ והריבויים האלגבריים הם $a_1=2,\,a_2=1$. נראה כי $g_1\neq a_1$ ע\"י דירוג המטריצה המתאימה: $$\begin{aligned}
-    g_1&=\dim(V_2)=\dim\left(\mathop{\mathrm{N}}(2I_3-A)\right)=\dim\left(\mathop{\mathrm{N}}\begin{pmatrix}
-    0 & -1 & 0 \\
-    0 & 0 & -1 \\
-    0 & 0 & -1
-    \end{pmatrix}\right)\\
-    &=\dim\left(\mathop{\mathrm{N}}\begin{pmatrix}
-    0 & 1 & 0 \\
-    0 & 0 & 1 \\
-    0 & 0 & 0
-    \end{pmatrix}\right)=1
-    \end{aligned}$$ אין צורך למצוא בסיס, כי כבר רואים שמתקיים $g_1<a_1$, ולכן אין מספיק ו\"ע לבסיס לכל המרחב. למעשה, ניתן למצוא לכל היותר שני ו\"ע בת\"ל במקרה זה.
+2 & 1 & 0 \\
+0 & 2 & 1 \\
+0 & 0 & 3
+\end{pmatrix}$$ נחשב פולינום אופייני: $$p_A(x)=\det(xI_3-A)=\det\begin{pmatrix}
+x-2 & -1 & 0 \\
+0 & x-2 & -1 \\
+0 & 0 & x-3
+\end{pmatrix}=(x-2)^2(x-3)$$ הע\"ע הם $\lambda_1=2,\,\lambda_2=3$ והריבויים האלגבריים הם $a_1=2,\,a_2=1$. נראה כי $g_1\neq a_1$ ע\"י דירוג המטריצה המתאימה: $$\begin{aligned}
+g_1&=\dim(V_2)=\dim\left(\mathop{\mathrm{N}}(2I_3-A)\right)=\dim\left(\mathop{\mathrm{N}}\begin{pmatrix}
+0 & -1 & 0 \\
+0 & 0 & -1 \\
+0 & 0 & -1
+\end{pmatrix}\right)\\
+&=\dim\left(\mathop{\mathrm{N}}\begin{pmatrix}
+0 & 1 & 0 \\
+0 & 0 & 1 \\
+0 & 0 & 0
+\end{pmatrix}\right)=1
+\end{aligned}$$ אין צורך למצוא בסיס, כי כבר רואים שמתקיים $g_1<a_1$, ולכן אין מספיק ו\"ע לבסיס לכל המרחב. למעשה, ניתן למצוא לכל היותר שני ו\"ע בת\"ל במקרה זה.
 :::
 נשאלת השאלה: האם השוויון $g_i=a_i$ לכל ע\"ע $\lambda_i$ הוא גם תנאי הכרחי ללכסינות? התשובה היא כן. קודם כל נוכיח טענת עזר - ההוכחה היא [לצורך העשרה]{.underline} לסקרנים.
 
@@ -680,19 +680,19 @@ x-a & b \\
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
 א.  נניח כי $$,p_A(x)=p_B(x)=(x-\lambda_1)\cdots(x-\lambda_n)$$ כאשר $\lambda_1,...,\lambda_n\in\mathbb{F}$ לא בהכרח שונים. מכיוון ש- $A$ ו- $B$ לכסינות, שתיהן דומות למטריצה $$.D=\begin{pmatrix}
-    \lambda_1 & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n
-    \end{pmatrix}$$ פירוש הדבר שקיימות $P,Q\in\mathbb{M}_{n\times n}(\mathbb{C})$ הפיכות כך ש- $$.A=PDP^{-1},\quad B=QDQ^{-1}$$ מכאן נובע כי $D=Q^{-1}BQ$ וע\"י הצבה במשוואה השנייה נקבל $$.A=P(Q^{-1}BQ)P^{-1}=(PQ^{-1})B(PQ^{-1})^{-1}$$ נסמן $R=PQ^{-1}$. $R$ הפיכה, והראינו כי $A=RBR^{-1}$, כלומר $A,B$ דומות.
+\lambda_1 & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n
+\end{pmatrix}$$ פירוש הדבר שקיימות $P,Q\in\mathbb{M}_{n\times n}(\mathbb{C})$ הפיכות כך ש- $$.A=PDP^{-1},\quad B=QDQ^{-1}$$ מכאן נובע כי $D=Q^{-1}BQ$ וע\"י הצבה במשוואה השנייה נקבל $$.A=P(Q^{-1}BQ)P^{-1}=(PQ^{-1})B(PQ^{-1})^{-1}$$ נסמן $R=PQ^{-1}$. $R$ הפיכה, והראינו כי $A=RBR^{-1}$, כלומר $A,B$ דומות.
 
 ב.  לא. לצורך דוגמה נגדית נבחר $n=2$ ושתי מטריצות עם ע\"ע יחיד בעל ריבוי אלגברי $2$, כי אחרת שתיהן יהיו לכסינות (ודומות לפי הסעיף הקודם). למשל:
 
-    $$A=\begin{pmatrix}
-    0 & 1 \\
-    0 & 0
-    \end{pmatrix},\quad B=\mathbf{0}_{2\times 2}$$
+$$A=\begin{pmatrix}
+0 & 1 \\
+0 & 0
+\end{pmatrix},\quad B=\mathbf{0}_{2\times 2}$$
 
-    מתקיים $p_A(x)=p_B(x)=x^2$, אבל $A$ אינה לכסינה כי מתקיים $$.V_0=\mathop{\mathrm{N}}(0\cdot I_n-A)=\mathop{\mathrm{N}}(A)=\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\0\end{pmatrix}\right)$$ הריבוי הגיאומטרי הוא $1$, ואילו הריבוי האלגברי הוא $2$. זה מראה כי $A$ אינה לכסינה לפי משפט הלכסון. בפרט, לא ייתכן שהיא דומה למטריצה האלכסונית $B$.
+מתקיים $p_A(x)=p_B(x)=x^2$, אבל $A$ אינה לכסינה כי מתקיים $$.V_0=\mathop{\mathrm{N}}(0\cdot I_n-A)=\mathop{\mathrm{N}}(A)=\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\0\end{pmatrix}\right)$$ הריבוי הגיאומטרי הוא $1$, ואילו הריבוי האלגברי הוא $2$. זה מראה כי $A$ אינה לכסינה לפי משפט הלכסון. בפרט, לא ייתכן שהיא דומה למטריצה האלכסונית $B$.
 :::
 ## חישוב חזקה של מטריצה לכסינה
 
@@ -702,14 +702,14 @@ x-a & b \\
 **
 
 א.  *תהי $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ מטריצה אלכסונית מהצורה $$,D=\begin{pmatrix}
-    \lambda_1 & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n
-    \end{pmatrix}$$ כאשר $\lambda_1,...,\lambda_n\in\mathbb{F}$ לא בהכרח שונים. אז לכל $k\in\mathbb{N}$ מתקיים $$.D^k=\begin{pmatrix}
-    \lambda_1^k & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n^k
-    \end{pmatrix}$$*
+\lambda_1 & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n
+\end{pmatrix}$$ כאשר $\lambda_1,...,\lambda_n\in\mathbb{F}$ לא בהכרח שונים. אז לכל $k\in\mathbb{N}$ מתקיים $$.D^k=\begin{pmatrix}
+\lambda_1^k & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n^k
+\end{pmatrix}$$*
 
 ב.  *תהי $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ מטריצה לכסינה כך שקיימות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$, כאשר $P$ הפיכה ו- $D$ אלכסונית, כך ש- $$.A=PDP^{-1}$$ אז לכל $k\in\mathbb{N}$ מתקיים $$.A^k=PD^kP^{-1}$$*
 :::
@@ -718,47 +718,47 @@ x-a & b \\
 
 א.  המשמעות של חזקה עם מעריך $k$ היא שמכפילים את המטריצה בעצמה $k-1$ פעמים (ובסך הכל היא מופיעה $k$ פעמים). בכל שלב מכפילים שתי מטריצות אלכסוניות ומקבלים מטריצה אלכסונית שאיבריה על האלכסון הראשי הם המכפלות המתאימות, כלומר חזקות של הע\"ע של $D$.
 
-    $$\begin{aligned}
-    D^1&=D=\begin{pmatrix}
-    \lambda_1^1 & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n^1
-    \end{pmatrix} \\
-    D^2&=D\cdot D=\begin{pmatrix}
-    \lambda_1 & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n
-    \end{pmatrix}\begin{pmatrix}
-    \lambda_1 & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n
-    \end{pmatrix}=\begin{pmatrix}
-    \lambda_1^2 & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n^2
-    \end{pmatrix} \\
-    &\;\vdots \\
-    D^k&=D^{k-1}\cdot D=\begin{pmatrix}
-    \lambda_1^{k-1} & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n^{k-1}
-    \end{pmatrix}\begin{pmatrix}
-    \lambda_1 & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n
-    \end{pmatrix}=\begin{pmatrix}
-    \lambda_1^k & \cdots & 0 \\
-    \vdots & \ddots & \vdots \\
-    0 & \cdots & \lambda_n^k
-    \end{pmatrix}
-    \end{aligned}$$
+$$\begin{aligned}
+D^1&=D=\begin{pmatrix}
+\lambda_1^1 & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n^1
+\end{pmatrix} \\
+D^2&=D\cdot D=\begin{pmatrix}
+\lambda_1 & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n
+\end{pmatrix}\begin{pmatrix}
+\lambda_1 & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n
+\end{pmatrix}=\begin{pmatrix}
+\lambda_1^2 & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n^2
+\end{pmatrix} \\
+&\;\vdots \\
+D^k&=D^{k-1}\cdot D=\begin{pmatrix}
+\lambda_1^{k-1} & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n^{k-1}
+\end{pmatrix}\begin{pmatrix}
+\lambda_1 & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n
+\end{pmatrix}=\begin{pmatrix}
+\lambda_1^k & \cdots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \cdots & \lambda_n^k
+\end{pmatrix}
+\end{aligned}$$
 
 ב.  הפעם נקבל: $$\begin{aligned}
-    A^1&=A=PDP^{-1}=PD^1P^{-1} \\
-    A^2&=A\cdot A=(PDP^{-1})(PDP^{-1})=P(D\cdot D)P^{-1}=PD^2P^{-1} \\
-    &\;\vdots \\
-    A^k&=A^{k-1}\cdot A=(PD^{k-1}P^{-1})(PDP^{-1})=P(D^{k-1}\cdot D)P^{-1}=PD^kP^{-1}
-    \end{aligned}$$
+A^1&=A=PDP^{-1}=PD^1P^{-1} \\
+A^2&=A\cdot A=(PDP^{-1})(PDP^{-1})=P(D\cdot D)P^{-1}=PD^2P^{-1} \\
+&\;\vdots \\
+A^k&=A^{k-1}\cdot A=(PD^{k-1}P^{-1})(PDP^{-1})=P(D^{k-1}\cdot D)P^{-1}=PD^kP^{-1}
+\end{aligned}$$
 
 
 :::
@@ -808,99 +808,99 @@ A^k&=PD^kP^{-1}=\begin{pmatrix}
 :::
 ::: {.callout-note collapse="true" title="פתרון"}
 א.  נחשב פולינום אופייני בפיתוח לפי שורה $2$: $$\begin{aligned}
-    p_A(x)&=\det(xI_3-A)=\det\begin{pmatrix}
-    x-5 & 2 & 2\\
-    -2 & x-1 & 2\\
-    -2 & 2 & x-1
-    \end{pmatrix} \\
-    &\underset{R_2-R_3\to R_2}=\det\begin{pmatrix}
-    x-5 & 2 & 2\\
-    0 & x-3 & 3-x\\
-    -2 & 2 & x-1
-    \end{pmatrix} \\
-    &=(x-3)\left((x-5)(x-1)+4\right)-(3-x)\left(2(x-5)+4\right) \\
-    &=(x-3)(x^2-6x+9+2x-10+4)=(x-1)(x-3)^2
-    \end{aligned}$$ לכן, הע\"ע הם $\lambda_1=1,\,\lambda_2=3$ והריבויים האלגבריים הם $a_1=1,\,a_2=2$. נעבור למציאת בסיס לכל מרחב עצמי: $$\begin{aligned}
-    V_1&=\mathop{\mathrm{N}}(I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
-    -4 & 2 & 2\\
-    -2 & 0 & 2\\
-    -2 & 2 & 0
-    \end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
-    0 & 0 & 0\\
-    -2 & 0 & 2\\
-    -2 & 2 & 0
-    \end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
-    1 & 0 & -1\\
-    0 & 1 & -1\\
-    0 & 0 & 0
-    \end{pmatrix} \\
-    &=\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\1\\1\end{pmatrix}\right) \\
-    V_3&=\mathop{\mathrm{N}}(3I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
-    -2 & 2 & 2\\
-    -2 & 2 & 2\\
-    -2 & 2 & 2
-    \end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
-    1 & -1 & -1\\
-    0 & 0 & 0\\
-    0 & 0 & 0
-    \end{pmatrix} \\
-    &=\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\1\\0\end{pmatrix},\begin{pmatrix}1\\0\\1\end{pmatrix}\right)
-    \end{aligned}$$ לכן, הריבויים הגיאומטריים של $\lambda_1=1,\,\lambda_2=3$ הם $$g_1=a_1=1,\,g_2=a_2=2$$ ותנאי משפט הלכסון (גרסה -@thm-diag2) מתקיימים. כלומר $A$ לכסינה (ליתר דיוק, מעל $\mathbb{R}$).
+p_A(x)&=\det(xI_3-A)=\det\begin{pmatrix}
+x-5 & 2 & 2\\
+-2 & x-1 & 2\\
+-2 & 2 & x-1
+\end{pmatrix} \\
+&\underset{R_2-R_3\to R_2}=\det\begin{pmatrix}
+x-5 & 2 & 2\\
+0 & x-3 & 3-x\\
+-2 & 2 & x-1
+\end{pmatrix} \\
+&=(x-3)\left((x-5)(x-1)+4\right)-(3-x)\left(2(x-5)+4\right) \\
+&=(x-3)(x^2-6x+9+2x-10+4)=(x-1)(x-3)^2
+\end{aligned}$$ לכן, הע\"ע הם $\lambda_1=1,\,\lambda_2=3$ והריבויים האלגבריים הם $a_1=1,\,a_2=2$. נעבור למציאת בסיס לכל מרחב עצמי: $$\begin{aligned}
+V_1&=\mathop{\mathrm{N}}(I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
+-4 & 2 & 2\\
+-2 & 0 & 2\\
+-2 & 2 & 0
+\end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
+0 & 0 & 0\\
+-2 & 0 & 2\\
+-2 & 2 & 0
+\end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
+1 & 0 & -1\\
+0 & 1 & -1\\
+0 & 0 & 0
+\end{pmatrix} \\
+&=\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\1\\1\end{pmatrix}\right) \\
+V_3&=\mathop{\mathrm{N}}(3I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
+-2 & 2 & 2\\
+-2 & 2 & 2\\
+-2 & 2 & 2
+\end{pmatrix}=\mathop{\mathrm{N}}\begin{pmatrix}
+1 & -1 & -1\\
+0 & 0 & 0\\
+0 & 0 & 0
+\end{pmatrix} \\
+&=\mathop{\mathrm{Span}}\left(\begin{pmatrix}1\\1\\0\end{pmatrix},\begin{pmatrix}1\\0\\1\end{pmatrix}\right)
+\end{aligned}$$ לכן, הריבויים הגיאומטריים של $\lambda_1=1,\,\lambda_2=3$ הם $$g_1=a_1=1,\,g_2=a_2=2$$ ותנאי משפט הלכסון (גרסה -@thm-diag2) מתקיימים. כלומר $A$ לכסינה (ליתר דיוק, מעל $\mathbb{R}$).
 
 ב.  מצאנו בסיס של ו\"ע. נבחר סדר ונסתכל על המטריצה שאלו עמודותיה: $$P=\begin{pmatrix}
-    1 & 1 & 1 \\ 
-    1 & 1 & 0 \\
-    1 & 0 & 1
-    \end{pmatrix}$$
+1 & 1 & 1 \\ 
+1 & 1 & 0 \\
+1 & 0 & 1
+\end{pmatrix}$$
 
-    יהי $k\in\mathbb{N}$. לצורך חישוב $A^k$ נמצא את $P^{-1}$ ע\"י דירוג קנוני של $\left(P|I_3\right)$. כך נקבל $$.P^{-1}=
-    \begin{pmatrix}
-    -1 & 1 & 1\\
-    1 & 0 & -1\\
-    1 & -1 & 0
-    \end{pmatrix}$$ לבסוף, לפי טענה -@prp-matrix-power נובע כי $$\begin{aligned}
-    A^k&=PD^kP^{-1}=\begin{pmatrix}
-    1 & 1 & 1 \\ 
-    1 & 1 & 0 \\
-    1 & 0 & 1
-    \end{pmatrix}\begin{pmatrix}
-    1^k & 0 & 0\\
-    0 & 3^k & 0\\
-    0 & 0 & 3^k
-    \end{pmatrix}\begin{pmatrix}
-    -1 & 1 & 1\\
-    1 & 0 & -1\\
-    1 & -1 & 0
-    \end{pmatrix} \\
-    &=\begin{pmatrix}
-    2\cdot 3^k-1 & 1-3^k & 1-3^k\\
-    3^k-1 & 1 & 1-3^k\\
-    3^k-1 & 1-3^k & 1
-    \end{pmatrix}
-    \end{aligned}$$
+יהי $k\in\mathbb{N}$. לצורך חישוב $A^k$ נמצא את $P^{-1}$ ע\"י דירוג קנוני של $\left(P|I_3\right)$. כך נקבל $$.P^{-1}=
+\begin{pmatrix}
+-1 & 1 & 1\\
+1 & 0 & -1\\
+1 & -1 & 0
+\end{pmatrix}$$ לבסוף, לפי טענה -@prp-matrix-power נובע כי $$\begin{aligned}
+A^k&=PD^kP^{-1}=\begin{pmatrix}
+1 & 1 & 1 \\ 
+1 & 1 & 0 \\
+1 & 0 & 1
+\end{pmatrix}\begin{pmatrix}
+1^k & 0 & 0\\
+0 & 3^k & 0\\
+0 & 0 & 3^k
+\end{pmatrix}\begin{pmatrix}
+-1 & 1 & 1\\
+1 & 0 & -1\\
+1 & -1 & 0
+\end{pmatrix} \\
+&=\begin{pmatrix}
+2\cdot 3^k-1 & 1-3^k & 1-3^k\\
+3^k-1 & 1 & 1-3^k\\
+3^k-1 & 1-3^k & 1
+\end{pmatrix}
+\end{aligned}$$
 :::
 ::: example
 יש מקרים פשוטים יותר בהם אין צורך למצוא את $P^{-1}$. אלה המקרים שבהם כל הע\"ע של המטריצה הלכסינה $A$ שייכים ל- $\Set{-1,0,1}$. נסתכל על שני מקרים כאלה:
 
 א.  אם המטריצה האלכסונית המתאימה היא $$,D=\begin{pmatrix}
-    0 & 0 & 0 \\
-    0 & 1 & 0 \\
-    0 & 0 & 1
-    \end{pmatrix}$$ נקבל $$D^k=\begin{pmatrix}
-    0^k & 0 & 0 \\
-    0 & 1^k & 0 \\
-    0 & 0 & 1^k
-    \end{pmatrix}=D$$ לכל $k\in\mathbb{N}$. מכאן נובע כי $$,A^k=PD^kP^{-1}=PDP^{-1}=A$$ ואין צורך למצוא את $P^{-1}$. עדיין צריך לוודא ש- $A$ לכסינה כהצדקה לחישוב.
+0 & 0 & 0 \\
+0 & 1 & 0 \\
+0 & 0 & 1
+\end{pmatrix}$$ נקבל $$D^k=\begin{pmatrix}
+0^k & 0 & 0 \\
+0 & 1^k & 0 \\
+0 & 0 & 1^k
+\end{pmatrix}=D$$ לכל $k\in\mathbb{N}$. מכאן נובע כי $$,A^k=PD^kP^{-1}=PDP^{-1}=A$$ ואין צורך למצוא את $P^{-1}$. עדיין צריך לוודא ש- $A$ לכסינה כהצדקה לחישוב.
 
 ב.  אם המטריצה האלכסונית המתאימה היא $$,D=\begin{pmatrix}
-    -1 & 0 & 0 \\
-    0 & 0 & 0 \\
-    0 & 0 & 1
-    \end{pmatrix}$$ נקבל $$D^k=\begin{pmatrix}
-    (-1)^k & 0 & 0 \\
-    0 & 0 & 0 \\
-    0 & 0 & 1
-    \end{pmatrix}$$ אם $k$ אי-זוגי אז $D^k=D$, ואם $k$ זוגי אז $D^k=D^2$. לכן, לכל $k=2m-1$ אי-זוגי נקבל $$.A^{2m-1}=PD^{2m-1}P^{-1}=PDP^{-1}=A$$ לעומת זאת, לכל $k=2m$ זוגי נקבל $$.A^{2m}=PD^{2m}P^{-1}=PD^2P^{-1}=A^2$$
+-1 & 0 & 0 \\
+0 & 0 & 0 \\
+0 & 0 & 1
+\end{pmatrix}$$ נקבל $$D^k=\begin{pmatrix}
+(-1)^k & 0 & 0 \\
+0 & 0 & 0 \\
+0 & 0 & 1
+\end{pmatrix}$$ אם $k$ אי-זוגי אז $D^k=D$, ואם $k$ זוגי אז $D^k=D^2$. לכן, לכל $k=2m-1$ אי-זוגי נקבל $$.A^{2m-1}=PD^{2m-1}P^{-1}=PDP^{-1}=A$$ לעומת זאת, לכל $k=2m$ זוגי נקבל $$.A^{2m}=PD^{2m}P^{-1}=PD^2P^{-1}=A^2$$
 :::
 ניזכר כיצד מגדירים $p(A)$ עבור פולינום $p(x)$ ומטריצה $A\in\mathbb{M}_{n\times n}(\mathbb{F})$. ההגדרה היא באמצעות צירוף לינארי של חזקות המטריצה, כאשר $A^0=I_n$.
 
@@ -950,29 +950,29 @@ p(A)&=A^2+3A+2I_2=\begin{pmatrix}
 נכתוב $$p(x)=a_mx^m+....+a_1x+a_0$$ כאשר $a_0,a_1,...,a_m\in\mathbb{F}$.
 
 א.  לכל $k\in\mathbb{N}$ מתקיים: $$\begin{aligned}
-    Av&=\lambda v \\
-    A^2v&=A(\lambda v)=\lambda^2 v \\
-    &\thinspace\vdots \\
-    A^kv&=A(\lambda^{k-1}v)=\lambda^k v
-    \end{aligned}$$ מכאן: $$\begin{aligned}
-    p(A)v&=a_mA^mv+...+a_1Av+a_0I_nv=a_m\lambda^mv+...+a_1\lambda v+a_0v \\
-    &=(a_m\lambda^m+...+a_1\lambda+a_0)v=p(\lambda)v
-    \end{aligned}$$ קיבלנו כי $v$ הוא ו\"ע של $p(A)$ המתאים לע\"ע $p(\lambda)$.
+Av&=\lambda v \\
+A^2v&=A(\lambda v)=\lambda^2 v \\
+&\thinspace\vdots \\
+A^kv&=A(\lambda^{k-1}v)=\lambda^k v
+\end{aligned}$$ מכאן: $$\begin{aligned}
+p(A)v&=a_mA^mv+...+a_1Av+a_0I_nv=a_m\lambda^mv+...+a_1\lambda v+a_0v \\
+&=(a_m\lambda^m+...+a_1\lambda+a_0)v=p(\lambda)v
+\end{aligned}$$ קיבלנו כי $v$ הוא ו\"ע של $p(A)$ המתאים לע\"ע $p(\lambda)$.
 
 ב.  לפי טענה -@prp-matrix-power מתקיים $$A^k=PD^kP^{-1}$$ לכל $k\in\mathbb{N}$. נציב זאת בנוסחה של $p(A)$ ונקבל: $$\begin{aligned}
-    p(A)&=a_mA^m+...+a_1A+a_0I_n=a_mPD^mP^{-1}+...+a_1PDP^{-1}+a_0I \\
-    &=P(a_mD^m+...+a_1D+a_0I_n)P^{-1}=P\cdot p(D)\cdot P^{-1}
-    \end{aligned}$$ זה מראה כי $p(A)$ לכסינה כי מתקיים $$p(D)=\begin{pmatrix}
-    p(\lambda_1) & 0 & \cdots & 0 \\
-    0 & p(\lambda_2) & \cdots & 0 \\
-    \vdots & \vdots & \ddots & \vdots \\
-    0 & 0 & \cdots & p(\lambda_n)
-    \end{pmatrix}$$ כאשר $$.D=\begin{pmatrix}
-    \lambda_1 & 0 & \cdots & 0 \\
-    0 & \lambda_2 & \cdots & 0 \\
-    \vdots & \vdots & \ddots & \vdots \\
-    0 & 0 & \cdots & \lambda_n
-    \end{pmatrix}$$
+p(A)&=a_mA^m+...+a_1A+a_0I_n=a_mPD^mP^{-1}+...+a_1PDP^{-1}+a_0I \\
+&=P(a_mD^m+...+a_1D+a_0I_n)P^{-1}=P\cdot p(D)\cdot P^{-1}
+\end{aligned}$$ זה מראה כי $p(A)$ לכסינה כי מתקיים $$p(D)=\begin{pmatrix}
+p(\lambda_1) & 0 & \cdots & 0 \\
+0 & p(\lambda_2) & \cdots & 0 \\
+\vdots & \vdots & \ddots & \vdots \\
+0 & 0 & \cdots & p(\lambda_n)
+\end{pmatrix}$$ כאשר $$.D=\begin{pmatrix}
+\lambda_1 & 0 & \cdots & 0 \\
+0 & \lambda_2 & \cdots & 0 \\
+\vdots & \vdots & \ddots & \vdots \\
+0 & 0 & \cdots & \lambda_n
+\end{pmatrix}$$
 
 
 :::
@@ -1036,12 +1036,12 @@ p(A)&=Pp(D)P^{-1}=\begin{pmatrix}
 ::: {.callout-note collapse="true" title="פתרון"}
 א.  יהי $\lambda\in\mathbb{C}$ ע\"ע של $A$ (תמיד יש לפחות ע\"ע מרוכב אחד) המתאים לו\"ע $v\in\mathbb{C}^n$. מצד אחד: $$A^kv=\lambda^kv$$
 
-    מצד שני: $$A^kv=\mathbf{0}_{n\times n}v=\underline{0}$$
+מצד שני: $$A^kv=\mathbf{0}_{n\times n}v=\underline{0}$$
 
-    מכאן נובע כי $$,\lambda^k v=\underline{0}$$ וזה גורר $$\lambda^k=0$$ כי אחרת כפל ב- $\frac{1}{\lambda^k}$ ייתן $v=\underline{0}$ וזו סתירה להגדרת ו\"ע. לכן, בהכרח $\lambda=0$ כנדרש. הריבוי האלגברי שלו הוא $n$, כי אין עוד ע\"ע וסכום הריבויים האלגבריים של מטריצה מסדר $n\times n$ הוא תמיד $n$.
+מכאן נובע כי $$,\lambda^k v=\underline{0}$$ וזה גורר $$\lambda^k=0$$ כי אחרת כפל ב- $\frac{1}{\lambda^k}$ ייתן $v=\underline{0}$ וזו סתירה להגדרת ו\"ע. לכן, בהכרח $\lambda=0$ כנדרש. הריבוי האלגברי שלו הוא $n$, כי אין עוד ע\"ע וסכום הריבויים האלגבריים של מטריצה מסדר $n\times n$ הוא תמיד $n$.
 
 ב.  התשובה היא לא. ראשית נשים לב שאם $A$ לכסינה, אז היא דומה למטריצה האלכסונית $\mathbf{0}_{n\times n}$ ולכן קיימת $P\in\mathbb{M}_{n\times n}(\mathbb{C})$ כך ש- $$.A=P\cdot\mathbf{0}_{n\times n}\cdot P^{-1}=\mathbf{0}_{n\times n}$$ אם כן, כדוגמה נגדית נמצא פתרון לא טריוויאלי למשוואה $A^k=\mathbf{0}_{n\times n}$ עבור $n,k\in\mathbb{N}$ מסוימים. נבחר $n=k=2$ ומטריצה $$.A=\begin{pmatrix}
-    0 & 1 \\
-    0 & 0
-    \end{pmatrix}$$ מתקיים $A^2=\mathbf{0}_{2\times 2}$, אך $A$ עצמה אינה לכסינה. כבר הראינו זאת בסעיף ב' של תרגיל -@exr-not-similar.
+0 & 1 \\
+0 & 0
+\end{pmatrix}$$ מתקיים $A^2=\mathbf{0}_{2\times 2}$, אך $A$ עצמה אינה לכסינה. כבר הראינו זאת בסעיף ב' של תרגיל -@exr-not-similar.
 :::
