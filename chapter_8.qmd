@@ -967,7 +967,7 @@ p(A)v&=a_mA^mv+...+a_1Av+a_0I_nv=a_m\lambda^mv+...+a_1\lambda v+a_0v \\
 ב.  לפי טענה -@prp-matrix-power מתקיים $$A^k=PD^kP^{-1}$$ לכל $k\in\mathbb{N}$. נציב זאת בנוסחה של $p(A)$ ונקבל: $$\begin{aligned}
 p(A)&=a_mA^m+...+a_1A+a_0I_n=a_mPD^mP^{-1}+...+a_1PDP^{-1}+a_0I \\
 &=P(a_mD^m+...+a_1D+a_0I_n)P^{-1}=P\cdot p(D)\cdot P^{-1}
-\end{aligned}$$ זה מראה כי $p(A)$ לכסינה כי מתקיים $$p(D)=\begin{pmatrix}
+\end{aligned}$$ זה מראה כי $p(A)$ לכסינה כי מתקיים $$,p(D)=\begin{pmatrix}
 p(\lambda_1) & 0 & \cdots & 0 \\
 0 & p(\lambda_2) & \cdots & 0 \\
 \vdots & \vdots & \ddots & \vdots \\
