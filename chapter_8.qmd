@@ -863,7 +863,7 @@ V_3&=\mathop{\mathrm{N}}(3I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
 -1 & 1 & 1\\
 1 & 0 & -1\\
 1 & -1 & 0
-\end{pmatrix}$$ לבסוף, לפי טענה -@prp-matrix-power נובע כי $$\begin{aligned}
+\end{pmatrix}$$ לבסוף, לפי טענה -@prp-matrix-power מתקיים: $$\begin{aligned}
 A^k&=PD^kP^{-1}=\begin{pmatrix}
 1 & 1 & 1 \\ 
 1 & 1 & 0 \\
