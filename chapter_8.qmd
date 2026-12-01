@@ -419,7 +419,8 @@ $$
 .\lambda_i v_i=\alpha_1 \lambda_i v_1+...+\alpha_{i-1}\lambda_i v_{i-1}
 $$ {#eq-eigenvalues-3}
 
-לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$.\underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $1\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם $j=1$, מהמשוואה $\underline{0}=\alpha_1(\lambda_1-\lambda_i)v_1$ מתקבלת סתירה, משום ש- $\alpha_1\neq 0$, $\lambda_1\neq\lambda_i$ ו- $v_1\neq\underline{0}$. אם $j\geq2$, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$ בסתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל.
+לבסוף, נחסיר את משוואה [-@eq-eigenvalues-3] ממשוואה [-@eq-eigenvalues-2] ונקבל $$.\underline{0}=\alpha_1 (\lambda_1-\lambda_i) v_1+...+\alpha_{i-1}(\lambda_{i-1}-\lambda_i) v_{i-1}$$ לפי משוואה [-@eq-eigenvalues-1] קיים $1\leq j\leq i-1$ מקסימלי עבורו $\alpha_j\neq 0$, כי אחרת $v_i=\underline{0}$ וזו סתירה להגדרה של ו\"ע. בנוסף, מתקיים $\lambda_j-\lambda_i\neq 0$ כי הע\"ע שונים. אם $j=1$, מהמשוואה $\underline{0}=\alpha_1(\lambda_1-\lambda_i)v_1$ מתקבלת סתירה, משום ש- $\alpha_1\neq 0$, $\lambda_1\neq\lambda_i$ ו- $v_1\neq\underline{0}$. אם $j\geq2$, נבודד את $v_j$ מתוך המשוואה ונקבל $$.v_j\in\mathop{\mathrm{Span}}(v_1,...,v_{j-1})$$
+בסתירה להנחת המינימליות של $i$. לכן, בהכרח $\Set{v_1,...,v_k}$ בת\"ל.
 :::
 ::: definition
 לכל ע\"ע $\lambda_i\in\mathbb{F}$ של $A$, נסמן $g_i=\dim(V_{\lambda_i})$ ונקרא לו הריבוי הגיאומטרי של הע\"ע $\lambda_i$.
@@ -436,11 +437,16 @@ $$ {#eq-eigenvalues-3}
 
 נרצה לפעול לפי אלגוריתם כדי לקבוע האם מטריצה $A\in\mathbb{M}_{n\times n}(\mathbb{F})$ היא לכסינה. אם התשובה חיובית, נרצה שהאלגוריתם גם יוביל אותנו למטריצות $P,D\in\mathbb{M}_{n\times n}(\mathbb{F})$ עבורן מתקיים $$.A=PDP^{-1}$$
 
-לפני שנתאר את האלגוריתם, נגדיר גודל נוסף הקשור לע\"ע, בדומה לריבוי הגיאומטרי. לכל ע\"ע $\lambda_i$ של $A$, הגורם $x-\lambda_i$ מופיע בפולינום האופייני בחזקה מסוימת. נסמן חזקה זו ב- $a_i$. אם הפולינום האופייני מתפצל כולו לגורמים לינאריים מעל $\mathbb{F}$, אז ניתן לכתוב
+לפני שנתאר את האלגוריתם, נגדיר גודל נוסף הקשור לע\"ע, בדומה לריבוי הגיאומטרי. לכל ע\"ע $\lambda_i$ של $A$, הגורם $x-\lambda_i$ מופיע בפולינום האופייני בחזקה מסוימת. נסמן את המעריך של חזקה זו ב- $a_i$. אם הפולינום האופייני מתפצל כולו לגורמים לינאריים מעל $\mathbb{F}$, אז ניתן לכתוב
 $$
 ,p_A(x)=(x-\lambda_1)^{a_1}\cdots(x-\lambda_k)^{a_k}
 $$
 כאשר $\lambda_1,\ldots,\lambda_k$ הם הע\"ע השונים של $A$.
+אם אין פיצול מלא לגורמים לינאריים, הפירוק הוא מהצורה
+$$
+,p_A(x)=(x-\lambda_1)^{a_1}\cdots(x-\lambda_k)^{a_k}q(x)
+$$
+כאשר $q(x)$ הוא פולינום שאינו מתפצל לגורמים לינאריים מעל $\mathbb{F}$, ו- $\lambda_1,\ldots,\lambda_k$ הם הע\"ע השונים של $A$.
 
 ::: definition
 המעריך $a_i$ של הגורם $x-\lambda_i$ בפולינום האופייני $p_A(x)$ נקרא הריבוי האלגברי של הע\"ע $\lambda_i$.
@@ -548,7 +554,7 @@ V_3&=\mathop{\mathrm{N}}(3I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
 -1 & -1 & 1\\
 1 & 0 & 1\\
 0 & 1 & 1
-\end{pmatrix}\quad,\quad D=\begin{pmatrix}
+\end{pmatrix},\quad D=\begin{pmatrix}
 0 & 0 & 0\\
 0 & 0 & 0\\
 0 & 0 & 3
@@ -558,7 +564,7 @@ V_3&=\mathop{\mathrm{N}}(3I_3-A)=\mathop{\mathrm{N}}\begin{pmatrix}
 1 & -1 & -1\\
 1 & 1 & 0\\
 1 & 0 & 1
-\end{pmatrix}\quad,\quad D'=\begin{pmatrix}
+\end{pmatrix},\quad D'=\begin{pmatrix}
 3 & 0 & 0\\
 0 & 0 & 0\\
 0 & 0 & 0
@@ -655,7 +661,7 @@ x-\lambda_i & \cdots & 0 & 0 & \cdots & 0 \\
 ::: proof
 כפי שכבר תיארנו בשלב 2 של אלגוריתם הלכסון, שילוב שני התנאים מספיק כדי להבטיח ש- $A$ לכסינה. נדגיש שוב: איחוד הבסיסים של המרחבים העצמיים הוא קבוצה בת\"ל (לפי מסקנה -@cor-eigenspace-union) המורכבת מ- $$\sum_{i=1}^k g_i=\sum_{i=1}^k a_i=n$$ וקטורים עצמיים. לכן, זהו בסיס ל- $\mathbb{F}^n$ לפי משפט \"שלישי חינם\", ומכאן נובע כי $A$ לכסינה לפי משפט הלכסון.
 
-כדי להראות ששני התנאים הכרחיים, נניח כי $A$ לכסינה. כלומר קיימות $P\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה ו- $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ אלכסונית כך ש- $$.A=PDP^{-1}$$ לפי טענה -@prp-char-poly מתקיים $p_A(x)=p_D(x)$. האלכסון של $D$ מורכב מהערכים העצמיים $\lambda_1,...,\lambda_k$, כאשר כל $\lambda_i$ מופיע $a_i$ פעמים, ולכן $$p_D(x)=\prod_{i=1}^k (x-\lambda_i)^{a_i}$$ עמודות $P$ המתאימות להופעות של $\lambda_i$ על האלכסון של $D$ נותנות $a_i$ וקטורים עצמיים בת\"ל ב- $V_{\lambda_i}$, ולכן $g_i\geq a_i$. יחד עם הטענה הקודמת $g_i\leq a_i$ מתקבל $g_i=a_i$.
+כדי להראות ששני התנאים הכרחיים, נניח כי $A$ לכסינה. כלומר קיימות $P\in\mathbb{M}_{n\times n}(\mathbb{F})$ הפיכה ו- $D\in\mathbb{M}_{n\times n}(\mathbb{F})$ אלכסונית כך ש- $$.A=PDP^{-1}$$ לפי טענה -@prp-char-poly מתקיים $p_A(x)=p_D(x)$. האלכסון של $D$ מורכב מהערכים העצמיים $\lambda_1,...,\lambda_k$, כאשר כל $\lambda_i$ מופיע $a_i$ פעמים, ולכן $$p_D(x)=\prod_{i=1}^k (x-\lambda_i)^{a_i}$$ עמודות $P$ המתאימות להופעות של $\lambda_i$ על האלכסון של $D$ נותנות $a_i$ וקטורים עצמיים בת\"ל ב- $V_{\lambda_i}$, ולכן $g_i\geq a_i$. יחד עם הטענה הקודמת לפיה $g_i\leq a_i$, מתקבל $g_i=a_i$.
 :::
 ::: exercise
 לאילו $a,b\in\mathbb{R}$ המטריצה $$A=\begin{pmatrix}
