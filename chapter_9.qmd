@@ -415,7 +415,7 @@ $$\alpha_i=0$$ שהרי $\|v_i\|\neq 0$ כי $v_i\neq 0$ לפי הנתון. לכ
 
 ::: {.callout-note collapse="true" title="פתרון"}
 1.  נדרוש שהמכפלה הסקלרית תתאפס לכל זוג וקטורים ב- $B$. לפי טענה -@prp-ortho-dot מתקיים: $$\begin{cases}
-    (rv_1+v_2+v_3)\cdot(v_1+sv_2+v_3)&=r\|v_1\|^2+s\|v_1\|^2+\|v_3\|^2=r+s+1 \\
+    (rv_1+v_2+v_3)\cdot(v_1+sv_2+v_3)&=r\|v_1\|^2+s\|v_2\|^2+\|v_3\|^2=r+s+1 \\
     (v_1+sv_2+v_3)\cdot(v_1+v_2+tv_3)&=1+s+t \\
     (rv_1+v_2+v_3)\cdot(v_1+v_2+tv_3)&=r+1+t\\
     \end{cases}$$ לכן, יש לפתור את הממ\"ל הבאה: $$\begin{cases}
@@ -517,7 +517,7 @@ $$\alpha_i=0$$ שהרי $\|v_i\|\neq 0$ כי $v_i\neq 0$ לפי הנתון. לכ
 
 ::: {.exercise #exr-orthogonal-by-basis}
 
-יהי $W\subseteq\mathbb{R}^n$ תת-מרחב בעל בסיס $\Set{w_1,...,w_m}$. אז לכל $v\in\mathbb{R}^n$ מתקיים: $$\forall w\in W\thinspace :\thinspace v\perp w \iff \forall 1\leq i\leq m \thinspace :\thinspace v\perp w_m$$
+יהי $W\subseteq\mathbb{R}^n$ תת-מרחב בעל בסיס $\Set{w_1,...,w_m}$. אז לכל $v\in\mathbb{R}^n$ מתקיים: $$\forall w\in W\thinspace :\thinspace v\perp w \iff \forall 1\leq i\leq m \thinspace :\thinspace v\perp w_i$$
 
 ובמילים: $v$ מאונך לכל וקטור ב- $W$ אם ורק אם הוא מאונך לכל וקטורי הבסיס.
 :::
@@ -808,7 +808,7 @@ v_n\\[-0.4ex]
 
 2.  נשתמש בסעיף הקודם עבור $w=v$ ונקבל $$\begin{aligned}
     .\|Pv\|^2=(Pv)\cdot (Pv)=v\cdot v=\|v\|^2
-    \end{aligned}$$ נוציא שורש ונקבל $\|Pv\|=\|v|\|$ כנדרש.
+    \end{aligned}$$ נוציא שורש ונקבל $\|Pv\|=\|v\|$ כנדרש.
 
  ◻
 :::
@@ -944,8 +944,8 @@ $A\in\mathbb{M}_{n\times n}(\mathbb{R})$ נקראת לכסינה אורתוגו�
  ◻
 :::
 
-::: remark
-למטריצה $A\in\mathbb{M}_{n\times n}(\mathbb{R})$ כללית מובטח לפחות ו\"ע אחד ב- $\mathbb{C}^n$, אך לא בהכרח ב- $\mathbb{R}^n$. אם $A$ סימטרית, הרי שלפי הטענה האחרונה בהכרח יש לה ו\"ע השייך ל- $\mathbb{R}^n$. למעשה, בהכרח יש בסיס (אורתונורמלי) ל- $\mathbb{R}^n$ המורכב מו\"ע של $A$ - לפי משפט שנוכיח בסוף הפרק.
+::: {.remark #rem-symmetric-real-eigenvector}
+למטריצה $A\in\mathbb{M}_{n\times n}(\mathbb{R})$ כללית מובטח לפחות ו\"ע אחד ב- $\mathbb{C}^n$, אך לא בהכרח ב- $\mathbb{R}^n$. אם $A$ סימטרית, הרי שלפי הטענה האחרונה בהכרח יש לה ו\"ע השייך ל- $\mathbb{R}^n$.
 :::
 
 #### אלגוריתם הלכסון האורתוגונלי
@@ -995,7 +995,7 @@ D&=\begin{pmatrix}
     -1 & x-2 & -1 \\
     0 & 1-x & x-1
     \end{pmatrix} \\
-    &\overset{\text{פיתוח לפי $R_3$}}=-(1-x)(2-x-1)+(x-1)\left((x-2)^2-1\right)^2 \\
+    &\overset{\text{פיתוח לפי $R_3$}}=-(1-x)(2-x-1)+(x-1)\left((x-2)^2-1\right) \\
     &=(x-1)(1-x+x^2-4x+3)=(x-1)(x^2-5x+4)\\
     &=(x-1)^2(x-4)
     \end{aligned}$$
@@ -1088,7 +1088,7 @@ D&=\begin{pmatrix}
 
 $$B=\Set{w_1,...,w_m,u_1,...,u_{n-m}}$$
 
-נרצה לקבל סתירה ע\"י מציאת ו\"ע $u_0\in\mathop{\mathrm{Span}}(u_1,...,u_{n-m})$ של $A$. זו סתירה כי לפי הבנייה כל ו\"ע של $A$ שייך לאחד מהמרחבים העצמיים שנפרש ע\"י אחד או יותר מהוקטורים $w_1,...,w_m$, אבל מתקיים $\mathop{\mathrm{Span}}(w_1,...,w_m)\cap\mathop{\mathrm{Span}}(u_1,...,u_{n-m})=\Set{\underline{0}}$ כי $B$ בת\"ל. נסמן $U=\mathop{\mathrm{Span}}(u_1,...,u_{n-m})$. כדי למצוא ו\"ע כנ\"ל נגדיר ה\"ל $S_A:U\to U$ ע\"י $$.S_A(u)=Au$$ נציין שההבדל בין $S_A$ ל- $T_A:\mathbb{R}^n\to \mathbb{R}^n$ הוא תחום ההגדרה בלבד - צמצמנו אותו ל- $U$. צריך לבדוק שהטווח הוא אכן $U$, כלומר $\mathop{\mathrm{Im}}(S_A)\subseteq U$. יהי $u\in U$. לכל $1\leq i\leq m$ ולכל $1\leq j\leq n-m$ מתקיים $w_i\perp u_j$. לכן, לפי טענה -@prp-symmetric-eigen מתקיים $w_i\perp u$ לכל $1\leq i\leq m$. לפי תרגיל -@exr-orthogonal-by-basis, נובע כי $$.(Au)\cdot w_i=u\cdot (Aw_i)=u\cdot (\lambda_iw_i)=\lambda_i(u\cdot w_i)=0$$ לפי מסקנה -@cor-orthonormal, נובע כי $$.Au=\sum_{i=1}^m\left((Au)\cdot w_i\right)w_i+\sum_{j=1}^{n-m}\left((Au)\cdot u_j\right)u_j=\sum_{j=1}^{n-m}\left((Au)\cdot u_j\right)u_j\in U$$ קיבלנו שאכן ניתן לקבוע את הטווח של $S_A$ להיות $U$. נסמן $B_U=\Set{u_1,...,u_{n-m}}$ ונראה כי המטריצה המייצגת $[S_A]_{B_U}$ היא סימטרית. לכל $1\leq j\leq n-m$ מתקיים $$,S_A(u_j)=Au_j=\sum_{i=1}^{n-m}\left((Au_j)\cdot u_i\right)u_i$$ ולכן (לפי הגדרת מטריצה מייצגת) לכל $1\leq i,j\leq n-m$ נקבל $$.([S_A]_{B_V})_{ij}=(Au_j)\cdot u_i=u_j\cdot (Au_i)=(Au_i)\cdot u_j=([S_A]_{B_V})_{ji}$$ אם כן, $[S_A]_{B_U}$ סימטרית וככזו יש לה ו\"ע $\begin{pmatrix}a_1\\\vdots\\a_{n-m}\end{pmatrix}\in\mathbb{R}^{n-m}$ המתאים לע\"ע $\lambda_0\in\mathbb{R}$. מהקוארדינטות של וקטור זה נקבל ו\"ע $$u_0=\sum_{i=1}^{n-m}a_iu_i\in U$$ עבור $S_A$, כי מתקיים $$.[S_A(u_0)]_{B_U}=[S_A]_{B_U}[u_0]_B=[S_A]_{B_U}\begin{pmatrix}a_1\\\vdots\\a_{n-m}\end{pmatrix}=\lambda_0[u_0]_{B_U}=[\lambda_0u_0]_{B_U}$$ זה אומר ש- $u_0$ הוא ו\"ע של $A$ עצמה, כי מתקיים $$.Au_0=S_A(u_0)=\lambda_0 u_0$$ זו בדיוק הסתירה ששאפנו לקבל. ◻
+נרצה לקבל סתירה ע\"י מציאת ו\"ע $u_0\in\mathop{\mathrm{Span}}(u_1,...,u_{n-m})$ של $A$. זו סתירה כי לפי הבנייה כל ו\"ע של $A$ שייך לאחד מהמרחבים העצמיים שנפרש ע\"י אחד או יותר מהוקטורים $w_1,...,w_m$, אבל מתקיים $\mathop{\mathrm{Span}}(w_1,...,w_m)\cap\mathop{\mathrm{Span}}(u_1,...,u_{n-m})=\Set{\underline{0}}$ כי $B$ בת\"ל. נסמן $U=\mathop{\mathrm{Span}}(u_1,...,u_{n-m})$. כדי למצוא ו\"ע כנ\"ל נגדיר ה\"ל $S_A:U\to U$ ע\"י $$.S_A(u)=Au$$ נציין שההבדל בין $S_A$ ל- $T_A:\mathbb{R}^n\to \mathbb{R}^n$ הוא תחום ההגדרה בלבד - צמצמנו אותו ל- $U$. צריך לבדוק שהטווח הוא אכן $U$, כלומר $\mathop{\mathrm{Im}}(S_A)\subseteq U$. יהי $u\in U$. לכל $1\leq i\leq m$ ולכל $1\leq j\leq n-m$ מתקיים $w_i\perp u_j$. לכן, לפי טענה -@prp-symmetric-eigen מתקיים $w_i\perp u$ לכל $1\leq i\leq m$. לפי תרגיל -@exr-orthogonal-by-basis, נובע כי $$.(Au)\cdot w_i=u\cdot (Aw_i)=u\cdot (\lambda_iw_i)=\lambda_i(u\cdot w_i)=0$$ לפי מסקנה -@cor-orthonormal, נובע כי $$.Au=\sum_{i=1}^m\left((Au)\cdot w_i\right)w_i+\sum_{j=1}^{n-m}\left((Au)\cdot u_j\right)u_j=\sum_{j=1}^{n-m}\left((Au)\cdot u_j\right)u_j\in U$$ קיבלנו שאכן ניתן לקבוע את הטווח של $S_A$ להיות $U$. נסמן $B_U=\Set{u_1,...,u_{n-m}}$ ונראה כי המטריצה המייצגת $[S_A]_{B_U}$ היא סימטרית. לכל $1\leq j\leq n-m$ מתקיים $$,S_A(u_j)=Au_j=\sum_{i=1}^{n-m}\left((Au_j)\cdot u_i\right)u_i$$ ולכן (לפי הגדרת מטריצה מייצגת) לכל $1\leq i,j\leq n-m$ נקבל $$.([S_A]_{B_U})_{ij}=(Au_j)\cdot u_i=u_j\cdot (Au_i)=(Au_i)\cdot u_j=([S_A]_{B_U})_{ji}$$ אם כן, $[S_A]_{B_U}$ סימטרית. לכן לפי הערה -@rem-symmetric-real-eigenvector יש לה ו\"ע ממשי $\begin{pmatrix}a_1\\\vdots\\a_{n-m}\end{pmatrix}\in\mathbb{R}^{n-m}$ המתאים לע\"ע $\lambda_0\in\mathbb{R}$. מהקוארדינטות של וקטור זה נקבל ו\"ע $$u_0=\sum_{i=1}^{n-m}a_iu_i\in U$$ עבור $S_A$, כי מתקיים $$.[S_A(u_0)]_{B_U}=[S_A]_{B_U}[u_0]_{B_U}=[S_A]_{B_U}\begin{pmatrix}a_1\\\vdots\\a_{n-m}\end{pmatrix}=\lambda_0[u_0]_{B_U}=[\lambda_0u_0]_{B_U}$$ זה אומר ש- $u_0$ הוא ו\"ע של $A$ עצמה, כי מתקיים $$.Au_0=S_A(u_0)=\lambda_0 u_0$$ זו בדיוק הסתירה ששאפנו לקבל. ◻
 :::
 
 ::: exercise
