@@ -944,7 +944,7 @@ $A\in\mathbb{M}_{n\times n}(\mathbb{R})$ נקראת לכסינה אורתוגו�
  ◻
 :::
 
-::: {.remark #rem-symmetric-real-eigenvector}
+::: {.remark .unnumbered #rem-symmetric-real-eigenvector}
 למטריצה $A\in\mathbb{M}_{n\times n}(\mathbb{R})$ כללית מובטח לפחות ו\"ע אחד ב- $\mathbb{C}^n$, אך לא בהכרח ב- $\mathbb{R}^n$. אם $A$ סימטרית, הרי שלפי הטענה האחרונה בהכרח יש לה ו\"ע השייך ל- $\mathbb{R}^n$.
 :::
 
