@@ -351,7 +351,7 @@ v\cdot w&=(\alpha_1v_1+...+\alpha_mv_m)\cdot w=\alpha_1(v_1\cdot w)+...+\alpha_m
         1
         \end{pmatrix}}\subseteq\mathbb{R}^3$$
 
-    זו קבוצה אורתונורמלית. לפי סעיף ז' של טענה -@prp-dot-properties-general, הגודל של כל וקטור הוא $1$ כתוצאה מהנרמול. ניתן לבדוק שכל המכפלות הסקלריות הן עדיין $0$, ונעשה זאת באופן כללי בטענה הבאה.
+  זו קבוצה אורתונורמלית. לפי סעיף ז' של טענה -@prp-dot-properties-general, הגודל של כל וקטור הוא $1$ כתוצאה מהנרמול. ניתן לבדוק שכל המכפלות הסקלריות הן עדיין $0$, ונעשה זאת באופן כללי בטענה הבאה.
 :::
 
 ::: proposition
@@ -377,7 +377,7 @@ v\cdot w&=(\alpha_1v_1+...+\alpha_mv_m)\cdot w=\alpha_1(v_1\cdot w)+...+\alpha_m
 
 א.  נשתמש בבי-לינאריות (מסקנה -@cor-bilinear) ונקבל $$.(\alpha_1v_1+...+\alpha_kv_k)\cdot(\beta_1v_1+...+\beta_kv_k)=\sum_{i=1}^k\sum_{j=1}^k\alpha_i\beta_j(v_i\cdot v_j)$$
 
-    לכל $1\leq i\leq k$ מתקיים $$,\sum_{j=1}^k\alpha_i\beta_j(v_i\cdot v_j)=0+...+0+\alpha_i\beta_i(v_i\cdot v_i)+0+...+0=\alpha_i\beta_i\|v_i\|^2$$ כי רק מחובר אחד (עבור $j=i$) בסכום לא מתאפס. נציב זאת במשוואה הקודמת ונקבל $$(\alpha_1v_1+...+\alpha_kv_k)\cdot(\beta_1v_1+...+\beta_kv_k)=\sum_{i=1}^k\alpha_i\beta_i\|v_i\|^2$$ כנדרש.
+ לכל $1\leq i\leq k$ מתקיים $$,\sum_{j=1}^k\alpha_i\beta_j(v_i\cdot v_j)=0+...+0+\alpha_i\beta_i(v_i\cdot v_i)+0+...+0=\alpha_i\beta_i\|v_i\|^2$$ כי רק מחובר אחד (עבור $j=i$) בסכום לא מתאפס. נציב זאת במשוואה הקודמת ונקבל $$(\alpha_1v_1+...+\alpha_kv_k)\cdot(\beta_1v_1+...+\beta_kv_k)=\sum_{i=1}^k\alpha_i\beta_i\|v_i\|^2$$ כנדרש.
 
 ב.  זהו מקרה פרטי של הסעיף הקודם. כאן $\|v_i\|=1$ לכל $1\leq i\leq k$, ולאחר הצבה נקבל $$.(\alpha_1v_1+...+\alpha_kv_k)\cdot(\beta_1v_1+...+\beta_kv_k)=\sum_{i=1}^k\alpha_i\beta_i$$
 
