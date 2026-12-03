@@ -522,7 +522,7 @@ $$\begin{aligned}
 ::: {.callout-note collapse="true" title="פתרון"}
 הכיוון $\implies$ מובן מאליו.
 
-בכיוון השני, נניח כי $v$ מאונך לכל וקטורי הבסיס. לכל $w\in W$ קיימים $\alpha_1,...,\alpha_m\in\mathbb{R}$ כך ש- $$.w=\sum_{i=1}^m\alpha_i w_i$$ לכן: $$,v\cdot w=\sum_{i=1}^m\alpha_i (v\cdot w_i)=\sum_{i=1}^m \alpha_i\cdot 0=0$$ כנדרש.
+בכיוון השני, נניח כי $v$ מאונך לכל וקטורי הבסיס. לכל $w\in W$ קיימים $\alpha_1,...,\alpha_m\in\mathbb{R}$ כך ש- $$.w=\sum_{i=1}^m\alpha_i w_i$$ לכן מתקיים $$,v\cdot w=\sum_{i=1}^m\alpha_i (v\cdot w_i)=\sum_{i=1}^m \alpha_i\cdot 0=0$$ כנדרש.
 :::
 
 ### תהליך גרם-שמידט
